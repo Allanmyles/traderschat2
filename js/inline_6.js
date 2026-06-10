@@ -1,0 +1,1 @@
+self.__next_f.push([1,"d:null\n11:[[\"$\",\"title\",\"0\",{\"children\":\"TagOption - Binary Trading Platform\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Trade binary options on synthetic indices\"}]]\n"])

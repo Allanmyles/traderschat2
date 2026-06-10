@@ -1,0 +1,2558 @@
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><base href="/" /><link rel="stylesheet" href="/css/8a7c861954c045bb.css" data-precedence="next"><link rel="preload" as="script" fetchpriority="low" href="/js/2bf3d2557f5eae5a.js"><script src="/js/82abf2d65f5428ae.js" async=""></script><script src="/js/ad4cf95c856c591c.js" async=""></script><script src="/js/2d67c5fb9d2cf758.js" async=""></script><script src="/js/turbopack-b3828122ecffa7ac.js" async=""></script><script src="/js/ff1a16fafef87110.js" async=""></script><script src="/js/d2be314c3ece3fbe.js" async=""></script><script src="/js/8e5a459394ec20b1.js" async=""></script><script src="/js/8b95424e1ef65462.js" async=""></script><script src="/js/2103f368d28ab59e.js" async=""></script><meta name="theme-color" content="#3B82F6"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><title>TagOption - Binary Trading Platform</title><meta name="description" content="Trade binary options on synthetic indices"><script src="/js/a6dad97d9634a72d.js" nomodule=""></script><style>@keyframes slide-in-one-tap {
+  from {
+    transform: translateY(80px);
+  }
+  to {
+    transform: translateY(0px);
+  }
+}
+
+.trust-hide-gracefully {
+  opacity: 0;
+}
+
+.trust-wallet-one-tap .hidden {
+    display: none;
+  }
+
+.trust-wallet-one-tap .semibold {
+    font-weight: 500;
+  }
+
+.trust-wallet-one-tap .binance-plex {
+    font-family: 'Binance';
+  }
+
+.trust-wallet-one-tap .rounded-full {
+    border-radius: 50%;
+  }
+
+.trust-wallet-one-tap .flex {
+    display: flex;
+  }
+
+.trust-wallet-one-tap .flex-col {
+    flex-direction: column;
+  }
+
+.trust-wallet-one-tap .items-center {
+    align-items: center;
+  }
+
+.trust-wallet-one-tap .space-between {
+    justify-content: space-between;
+  }
+
+.trust-wallet-one-tap .justify-center {
+    justify-content: center;
+  }
+
+.trust-wallet-one-tap .w-full {
+    width: 100%;
+  }
+
+.trust-wallet-one-tap .box {
+    transition: all 0.5s cubic-bezier(0, 0, 0, 1.43);
+    animation: slide-in-one-tap 0.5s cubic-bezier(0, 0, 0, 1.43);
+    width: 384px;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.25);
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    z-index: 1020;
+  }
+
+.trust-wallet-one-tap .header {
+    gap: 15px;
+    border-bottom: 1px solid #e6e6e6;
+    padding: 10px 18px;
+  }
+
+.trust-wallet-one-tap .header .left-items {
+      gap: 15px;
+    }
+
+.trust-wallet-one-tap .header .title {
+      color: #1e2329;
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 28px;
+    }
+
+.trust-wallet-one-tap .header .subtitle {
+      color: #474d57;
+      font-size: 14px;
+      line-height: 20px;
+    }
+
+.trust-wallet-one-tap .header .close {
+      color: #1e2329;
+      cursor: pointer;
+    }
+
+.trust-wallet-one-tap .body {
+    padding: 9px 18px;
+    gap: 10px;
+  }
+
+.trust-wallet-one-tap .body .right-items {
+      gap: 10px;
+      width: 100%;
+    }
+
+.trust-wallet-one-tap .body .right-items .wallet-title {
+        color: #1e2329;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 20px;
+      }
+
+.trust-wallet-one-tap .body .right-items .wallet-subtitle {
+        color: #474d57;
+        font-size: 14px;
+        line-height: 20px;
+      }
+
+.trust-wallet-one-tap .connect-indicator {
+    gap: 15px;
+    padding: 8px 0;
+  }
+
+.trust-wallet-one-tap .connect-indicator .flow-icon {
+      color: #474d57;
+    }
+
+.trust-wallet-one-tap .loading-color {
+    color: #fff;
+  }
+
+.trust-wallet-one-tap .button {
+    border-radius: 50px;
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    background-color: rgb(5, 0, 255);
+    border-color: rgb(229, 231, 235);
+    cursor: pointer;
+    text-align: center;
+    height: 45px;
+  }
+
+.trust-wallet-one-tap .button .button-text {
+      color: #fff;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 20px;
+    }
+
+.trust-wallet-one-tap .footer {
+    margin: 20px 30px;
+  }
+
+.trust-wallet-one-tap .check-icon {
+    color: #fff;
+  }
+
+  .trade-notice-card {
+    opacity: 0;
+    transform: translateX(-20px);
+    animation: notice-slide-in 0.35s ease-out forwards;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    background: #ffffff;
+    border-radius: 0.85rem;
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.06);
+    padding: 0.72rem;
+    margin: 0.35rem 0.5rem;
+    overflow: hidden;
+  }
+
+  @keyframes notice-slide-in {
+    from {
+      opacity: 0;
+      transform: translateX(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  .trade-notice-card.open {
+    background: linear-gradient(180deg, #eff6ff 0%, #ffffff 100%);
+    border-color: #bfdbfe;
+  }
+
+  .trade-notice-card.updated-win {
+    background: linear-gradient(180deg, rgba(16, 185, 129, 0.08), #ffffff 100%);
+    border-color: #22c55e;
+  }
+
+  .trade-notice-card.updated-loss {
+    background: linear-gradient(180deg, rgba(248, 113, 113, 0.08), #ffffff 100%);
+    border-color: #f87171;
+  }
+
+  .trade-notice-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.55rem;
+    margin-bottom: 0.65rem;
+  }
+
+  .trade-notice-symbol {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #0f172a;
+  }
+
+  .trade-notice-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.25rem;
+    color: #64748b;
+    font-size: 0.72rem;
+  }
+
+  .trade-notice-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.16rem 0.55rem;
+    border-radius: 9999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .trade-notice-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem 0.6rem;
+    font-size: 0.72rem;
+    color: #64748b;
+    margin-bottom: 0.7rem;
+  }
+
+  .trade-notice-status {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  .trade-notice-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    padding: 0.55rem 0.7rem;
+    border-radius: 0.85rem;
+    background: #f8fafc;
+    border: 1px solid rgba(148, 163, 184, 0.12);
+  }
+
+  .trade-notice-value {
+    font-size: 1rem;
+    font-weight: 700;
+  }
+
+  .trade-notice-result-text {
+    font-size: 0.68rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+  }
+
+  .trade-notice-update-banner {
+    margin-top: 0.7rem;
+    padding: 0.55rem 0.7rem;
+    border-radius: 0.85rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    font-size: 0.85rem;
+  }
+
+  .trade-notice-update-banner.win {
+    background: rgba(16, 185, 129, 0.12);
+    color: #166534;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+  }
+
+  .trade-notice-update-banner.loss {
+    background: rgba(248, 113, 113, 0.12);
+    color: #b91c1c;
+    border: 1px solid rgba(248, 113, 113, 0.2);
+  }
+
+  .trade-notice-card span {
+    display: inline-block;
+  }
+
+@font-face {
+  font-family: 'Binance';
+  src: local('Arial');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Binance';
+  src: local('Arial');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Binance';
+  src: local('Arial');
+  font-weight: 600;
+  font-style: normal;
+}
+      <div class="flex" bis_skin_checked="1"><button id="noticeTabOpen" data-tab="OPEN" class="flex-1 py-3 text-xs font-medium transition-colors relative text-[#3B82F6]">Open<div class="absolute bottom-0 left-0 right-0 h-0.5 bg-[#3B82F6]" bis_skin_checked="1"></div></button><button id="noticeTabClosed" data-tab="CLOSED" class="flex-1 py-3 text-xs font-medium transition-colors relative text-gray-400 hover:text-gray-700">Closed</button><button id="noticeTabTransactions" data-tab="TRANSACTIONS" class="flex-1 py-3 text-xs font-medium transition-colors relative text-gray-400 hover:text-gray-700">Transactions</button></div>
+
+/*# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL2FwcC9zcmMvb25lVGFwL3N0eWxlLmNzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFO0lBQ0UsMkJBQTJCO0VBQzdCO0VBQ0E7SUFDRSwwQkFBMEI7RUFDNUI7QUFDRjs7QUFFQTtFQUNFLFVBQVU7QUFDWjs7QUFHRTtJQUNFLGFBQWE7RUFDZjs7QUFFQTtJQUNFLGdCQUFnQjtFQUNsQjs7QUFFQTtJQUNFLHNCQUFzQjtFQUN4Qjs7QUFFQTtJQUNFLGtCQUFrQjtFQUNwQjs7QUFFQTtJQUNFLGFBQWE7RUFDZjs7QUFFQTtJQUNFLHNCQUFzQjtFQUN4Qjs7QUFFQTtJQUNFLG1CQUFtQjtFQUNyQjs7QUFFQTtJQUNFLDhCQUE4QjtFQUNoQzs7QUFFQTtJQUNFLHVCQUF1QjtFQUN6Qjs7QUFFQTtJQUNFLFdBQVc7RUFDYjs7QUFFQTtJQUNFLGdEQUFnRDtJQUNoRCw0REFBNEQ7SUFDNUQsWUFBWTtJQUNaLG1CQUFtQjtJQUNuQixnQkFBZ0I7SUFDaEIsK0NBQStDO0lBQy9DLGVBQWU7SUFDZixXQUFXO0lBQ1gsWUFBWTtJQUNaLGFBQWE7RUFDZjs7QUFFQTtJQUNFLFNBQVM7SUFDVCxnQ0FBZ0M7SUFDaEMsa0JBQWtCO0VBdUJwQjs7QUFyQkU7TUFDRSxTQUFTO0lBQ1g7O0FBRUE7TUFDRSxjQUFjO01BQ2QsZUFBZTtNQUNmLGdCQUFnQjtNQUNoQixpQkFBaUI7SUFDbkI7O0FBRUE7TUFDRSxjQUFjO01BQ2QsZUFBZTtNQUNmLGlCQUFpQjtJQUNuQjs7QUFFQTtNQUNFLGNBQWM7TUFDZCxlQUFlO0lBQ2pCOztBQUdGO0lBQ0UsaUJBQWlCO0lBQ2pCLFNBQVM7RUFtQlg7O0FBakJFO01BQ0UsU0FBUztNQUNULFdBQVc7SUFjYjs7QUFaRTtRQUNFLGNBQWM7UUFDZCxlQUFlO1FBQ2YsZ0JBQWdCO1FBQ2hCLGlCQUFpQjtNQUNuQjs7QUFFQTtRQUNFLGNBQWM7UUFDZCxlQUFlO1FBQ2YsaUJBQWlCO01BQ25COztBQUlKO0lBQ0UsU0FBUztJQUNULGNBQWM7RUFLaEI7O0FBSEU7TUFDRSxjQUFjO0lBQ2hCOztBQUdGO0lBQ0UsV0FBVztFQUNiOztBQUVBO0lBQ0UsbUJBQW1CO0lBQ25CLDhCQUE4QjtJQUM5QixtQkFBbUI7SUFDbkIsZ0NBQWdDO0lBQ2hDLGdDQUFnQztJQUNoQyxlQUFlO0lBQ2Ysa0JBQWtCO0lBQ2xCLFlBQVk7RUFRZDs7QUFORTtNQUNFLFdBQVc7TUFDWCxlQUFlO01BQ2YsZ0JBQWdCO01BQ2hCLGlCQUFpQjtJQUNuQjs7QUFHRjtJQUNFLGlCQUFpQjtFQUNuQjs7QUFFQTtJQUNFLFdBQVc7RUFDYjs7QUFHRjtFQUNFLHNCQUFzQjtFQUN0QiwrREFBMEU7RUFDMUUsZ0JBQWdCO0VBQ2hCLGtCQUFrQjtBQUNwQjs7QUFFQTtFQUNFLHNCQUFzQjtFQUN0QiwrREFBeUU7RUFDekUsZ0JBQWdCO0VBQ2hCLGtCQUFrQjtBQUNwQjs7QUFFQTtFQUNFLHNCQUFzQjtFQUN0QiwrREFBMkU7RUFDM0UsZ0JBQWdCO0VBQ2hCLGtCQUFrQjtBQUNwQiIsInNvdXJjZXNDb250ZW50IjpbIkBrZXlmcmFtZXMgc2xpZGUtaW4tb25lLXRhcCB7XG4gIGZyb20ge1xuICAgIHRyYW5zZm9ybTogdHJhbnNsYXRlWSg4MHB4KTtcbiAgfVxuICB0byB7XG4gICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDBweCk7XG4gIH1cbn1cblxuLnRydXN0LWhpZGUtZ3JhY2VmdWxseSB7XG4gIG9wYWNpdHk6IDA7XG59XG5cbi50cnVzdC13YWxsZXQtb25lLXRhcCB7XG4gIC5oaWRkZW4ge1xuICAgIGRpc3BsYXk6IG5vbmU7XG4gIH1cblxuICAuc2VtaWJvbGQge1xuICAgIGZvbnQtd2VpZ2h0OiA1MDA7XG4gIH1cblxuICAuYmluYW5jZS1wbGV4IHtcbiAgICBmb250LWZhbWlseTogJ0JpbmFuY2UnO1xuICB9XG5cbiAgLnJvdW5kZWQtZnVsbCB7XG4gICAgYm9yZGVyLXJhZGl1czogNTAlO1xuICB9XG5cbiAgLmZsZXgge1xuICAgIGRpc3BsYXk6IGZsZXg7XG4gIH1cblxuICAuZmxleC1jb2wge1xuICAgIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47XG4gIH1cblxuICAuaXRlbXMtY2VudGVyIHtcbiAgICBhbGlnbi1pdGVtczogY2VudGVyO1xuICB9XG5cbiAgLnNwYWNlLWJldHdlZW4ge1xuICAgIGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjtcbiAgfVxuXG4gIC5qdXN0aWZ5LWNlbnRlciB7XG4gICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gIH1cblxuICAudy1mdWxsIHtcbiAgICB3aWR0aDogMTAwJTtcbiAgfVxuXG4gIC5ib3gge1xuICAgIHRyYW5zaXRpb246IGFsbCAwLjVzIGN1YmljLWJlemllcigwLCAwLCAwLCAxLjQzKTtcbiAgICBhbmltYXRpb246IHNsaWRlLWluLW9uZS10YXAgMC41cyBjdWJpYy1iZXppZXIoMCwgMCwgMCwgMS40Myk7XG4gICAgd2lkdGg6IDM4NHB4O1xuICAgIGJvcmRlci1yYWRpdXM6IDE1cHg7XG4gICAgYmFja2dyb3VuZDogI2ZmZjtcbiAgICBib3gtc2hhZG93OiAwcHggMnB4IDRweCAwcHggcmdiYSgwLCAwLCAwLCAwLjI1KTtcbiAgICBwb3NpdGlvbjogZml4ZWQ7XG4gICAgcmlnaHQ6IDMwcHg7XG4gICAgYm90dG9tOiAzMHB4O1xuICAgIHotaW5kZXg6IDEwMjA7XG4gIH1cblxuICAuaGVhZGVyIHtcbiAgICBnYXA6IDE1cHg7XG4gICAgYm9yZGVyLWJvdHRvbTogMXB4IHNvbGlkICNlNmU2ZTY7XG4gICAgcGFkZGluZzogMTBweCAxOHB4O1xuXG4gICAgLmxlZnQtaXRlbXMge1xuICAgICAgZ2FwOiAxNXB4O1xuICAgIH1cblxuICAgIC50aXRsZSB7XG4gICAgICBjb2xvcjogIzFlMjMyOTtcbiAgICAgIGZvbnQtc2l6ZTogMThweDtcbiAgICAgIGZvbnQtd2VpZ2h0OiA2MDA7XG4gICAgICBsaW5lLWhlaWdodDogMjhweDtcbiAgICB9XG5cbiAgICAuc3VidGl0bGUge1xuICAgICAgY29sb3I6ICM0NzRkNTc7XG4gICAgICBmb250LXNpemU6IDE0cHg7XG4gICAgICBsaW5lLWhlaWdodDogMjBweDtcbiAgICB9XG5cbiAgICAuY2xvc2Uge1xuICAgICAgY29sb3I6ICMxZTIzMjk7XG4gICAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgfVxuICB9XG5cbiAgLmJvZHkge1xuICAgIHBhZGRpbmc6IDlweCAxOHB4O1xuICAgIGdhcDogMTBweDtcblxuICAgIC5yaWdodC1pdGVtcyB7XG4gICAgICBnYXA6IDEwcHg7XG4gICAgICB3aWR0aDogMTAwJTtcblxuICAgICAgLndhbGxldC10aXRsZSB7XG4gICAgICAgIGNvbG9yOiAjMWUyMzI5O1xuICAgICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICAgIGZvbnQtd2VpZ2h0OiA2MDA7XG4gICAgICAgIGxpbmUtaGVpZ2h0OiAyMHB4O1xuICAgICAgfVxuXG4gICAgICAud2FsbGV0LXN1YnRpdGxlIHtcbiAgICAgICAgY29sb3I6ICM0NzRkNTc7XG4gICAgICAgIGZvbnQtc2l6ZTogMTRweDtcbiAgICAgICAgbGluZS1oZWlnaHQ6IDIwcHg7XG4gICAgICB9XG4gICAgfVxuICB9XG5cbiAgLmNvbm5lY3QtaW5kaWNhdG9yIHtcbiAgICBnYXA6IDE1cHg7XG4gICAgcGFkZGluZzogOHB4IDA7XG5cbiAgICAuZmxvdy1pY29uIHtcbiAgICAgIGNvbG9yOiAjNDc0ZDU3O1xuICAgIH1cbiAgfVxuXG4gIC5sb2FkaW5nLWNvbG9yIHtcbiAgICBjb2xvcjogI2ZmZjtcbiAgfVxuXG4gIC5idXR0b24ge1xuICAgIGJvcmRlci1yYWRpdXM6IDUwcHg7XG4gICAgb3V0bGluZTogMnB4IHNvbGlkIHRyYW5zcGFyZW50O1xuICAgIG91dGxpbmUtb2Zmc2V0OiAycHg7XG4gICAgYmFja2dyb3VuZC1jb2xvcjogcmdiKDUsIDAsIDI1NSk7XG4gICAgYm9yZGVyLWNvbG9yOiByZ2IoMjI5LCAyMzEsIDIzNSk7XG4gICAgY3Vyc29yOiBwb2ludGVyO1xuICAgIHRleHQtYWxpZ246IGNlbnRlcjtcbiAgICBoZWlnaHQ6IDQ1cHg7XG5cbiAgICAuYnV0dG9uLXRleHQge1xuICAgICAgY29sb3I6ICNmZmY7XG4gICAgICBmb250LXNpemU6IDE2cHg7XG4gICAgICBmb250LXdlaWdodDogNjAwO1xuICAgICAgbGluZS1oZWlnaHQ6IDIwcHg7XG4gICAgfVxuICB9XG5cbiAgLmZvb3RlciB7XG4gICAgbWFyZ2luOiAyMHB4IDMwcHg7XG4gIH1cblxuICAuY2hlY2staWNvbiB7XG4gICAgY29sb3I6ICNmZmY7XG4gIH1cbn1cblxuQGZvbnQtZmFjZSB7XG4gIGZvbnQtZmFtaWx5OiAnQmluYW5jZSc7XG4gIHNyYzogdXJsKCcuL2ZvbnRzL2JpbmFuY2VQbGV4L0JpbmFuY2VQbGV4LVJlZ3VsYXIub3RmJykgZm9ybWF0KCdvcGVudHlwZScpO1xuICBmb250LXdlaWdodDogNDAwO1xuICBmb250LXN0eWxlOiBub3JtYWw7XG59XG5cbkBmb250LWZhY2Uge1xuICBmb250LWZhbWlseTogJ0JpbmFuY2UnO1xuICBzcmM6IHVybCgnLi9mb250cy9iaW5hbmNlUGxleC9CaW5hbmNlUGxleC1NZWRpdW0ub3RmJykgZm9ybWF0KCdvcGVudHlwZScpO1xuICBmb250LXdlaWdodDogNTAwO1xuICBmb250LXN0eWxlOiBub3JtYWw7XG59XG5cbkBmb250LWZhY2Uge1xuICBmb250LWZhbWlseTogJ0JpbmFuY2UnO1xuICBzcmM6IHVybCgnLi9mb250cy9iaW5hbmNlUGxleC9CaW5hbmNlUGxleC1TZW1pQm9sZC5vdGYnKSBmb3JtYXQoJ29wZW50eXBlJyk7XG4gIGZvbnQtd2VpZ2h0OiA2MDA7XG4gIGZvbnQtc3R5bGU6IG5vcm1hbDtcbn1cbiJdLCJzb3VyY2VSb290IjoiIn0= */</style><script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script></head><body class="antialiased" __processed_0ce52e2a-3c44-4315-aaf4-fc46717a607e__="true" bis_register="W3sibWFzdGVyIjp0cnVlLCJleHRlbnNpb25JZCI6ImVwcGlvY2VtaG1ubGJoanBsY2drb2ZjaWllZ29tY29uIiwiYWRibG9ja2VyU3RhdHVzIjp7IkRJU1BMQVkiOiJlbmFibGVkIiwiRkFDRUJPT0siOiJlbmFibGVkIiwiVFdJVFRFUiI6ImVuYWJsZWQiLCJSRURESVQiOiJlbmFibGVkIiwiUElOVEVSRVNUIjoiZW5hYmxlZCIsIklOU1RBR1JBTSI6ImVuYWJsZWQiLCJUSUtUT0siOiJkaXNhYmxlZCIsIkxJTktFRElOIjoiZW5hYmxlZCIsIkNPTkZJRyI6ImRpc2FibGVkIn0sInZlcnNpb24iOiIyLjAuNDciLCJzY29yZSI6MjAwNDcwfV0="><div hidden="" bis_skin_checked="1"><!--$--><!--/$--></div><div class="fixed inset-0 overflow-hidden bg-slate-50" bis_skin_checked="1"><div class="block h-full overflow-hidden" bis_skin_checked="1"><div class="h-full flex flex-col overflow-hidden overscroll-none bg-slate-50 md:hidden" bis_skin_checked="1"><div class="shrink-0 w-full relative overflow-hidden min-h-[280px]" bis_skin_checked="1" style="background: linear-gradient(135deg, rgb(30, 64, 175) 0%, rgb(59, 130, 246) 50%, rgb(14, 165, 233) 100%);"><div class="absolute inset-0 pointer-events-none" bis_skin_checked="1"><div class="absolute -top-6 -right-6 w-24 h-24 rounded-full bg-white/[0.08] blur-xl" bis_skin_checked="1"></div><div class="absolute -bottom-4 -left-4 w-16 h-16 rounded-full bg-white/[0.06] blur-lg" bis_skin_checked="1"></div></div><div class="relative flex items-center gap-2.5 px-3 py-2.5" bis_skin_checked="1"><div class="w-9 h-9 rounded-xl bg-white/15 backdrop-blur-sm flex items-center justify-center shrink-0 border border-white/10" bis_skin_checked="1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download text-white"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg></div><div class="flex-1 min-w-0" bis_skin_checked="1"><p class="text-[11px] font-bold text-white leading-tight">Get the TagOption App</p><p class="text-[9px] text-white/60 leading-tight mt-0.5">Get a better trading experience</p></div><a href="http://127.0.0.1:3000/download" class="shrink-0 px-3.5 py-1.5 rounded-lg bg-white text-[#2563EB] text-[11px] font-extrabold shadow-lg shadow-black/10 active:scale-95 transition-transform">Download</a><button class="shrink-0 p-1 text-white/60"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button></div></div><header class="shrink-0 flex items-center justify-between px-3 py-2 bg-white border-b border-gray-200 z-40"><div class="flex items-center gap-2" bis_skin_checked="1"><button><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu text-gray-500"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><div class="w-7 h-7 rounded-lg bg-[#ff444f] flex items-center justify-center" bis_skin_checked="1"><span class="text-white font-bold text-xs">T</span></div></div><div class="relative" bis_skin_checked="1"><button class="flex items-center gap-2 px-2 py-1 rounded-lg bg-gray-100"><div class="w-6 h-6 rounded-lg flex items-center justify-center text-[10px] font-bold transition-all bg-[#ff444f] text-white" bis_skin_checked="1">D</div><span class="text-xs font-bold text-[#ff444f]">$ 9,989.48</span><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-gray-400"><path d="m6 9 6 6 6-6"></path></svg></button></div><div class="flex items-center gap-2" bis_skin_checked="1"><button class="p-1.5 rounded-lg bg-gray-100 transition-colors" title="Mute Sounds"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume2 text-[#3B82F6]"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"></path><path d="M16 9a5 5 0 0 1 0 6"></path><path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path></svg></button><button class="px-3 py-1.5 bg-gradient-to-r from-[#3B82F6] to-[#2563EB] rounded-lg text-xs font-semibold text-white shadow-lg shadow-[#3B82F6]/25">Deposit</button><div class="relative" bis_skin_checked="1"><button class="relative p-1  rounded"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell text-gray-500"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg></button></div></div></header><div class="bg-slate-50 px-2 py-2 border-b border-gray-200" bis_skin_checked="1"><div class="flex gap-2 overflow-x-auto no-scrollbar" bis_skin_checked="1"><button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full whitespace-nowrap text-sm font-medium transition-all shrink-0 text-gray-400 hover:text-gray-900"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg><span>Matches/Differs</span></button><button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full whitespace-nowrap text-sm font-medium transition-all shrink-0 bg-white text-gray-900 border border-gray-200 shadow-sm"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-grid3x3 text-[#3B82F6]"><rect width="18" height="18" x="3" y="3" rx="2"></rect><path d="M3 9h18"></path><path d="M3 15h18"></path><path d="M9 3v18"></path><path d="M15 3v18"></path></svg><span>Even/Odd</span></button><button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full whitespace-nowrap text-sm font-medium transition-all shrink-0 text-gray-400 hover:text-gray-900"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-down"><path d="m21 16-4 4-4-4"></path><path d="M17 20V4"></path><path d="m3 8 4-4 4 4"></path><path d="M7 4v16"></path></svg><span>Over/Under</span></button></div></div><div class="flex-1 relative overflow-hidden" bis_skin_checked="1"><div class="absolute top-2 left-2 z-20" bis_skin_checked="1"><div class="relative" bis_skin_checked="1"><button class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-white border border-gray-200 shadow-lg active:scale-[0.98] transition-transform"><div class="w-6 h-6 rounded bg-gray-100 flex items-center justify-center" bis_skin_checked="1"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-no-axes-column text-[#3B82F6]"><line x1="18" x2="18" y1="20" y2="10"></line><line x1="12" x2="12" y1="20" y2="4"></line><line x1="6" x2="6" y1="20" y2="14"></line></svg></div><div class="flex flex-col items-start" bis_skin_checked="1"><span class="text-xs font-medium text-gray-900">Vol 10 (1s)</span><div class="flex items-center gap-1" bis_skin_checked="1"><span class="text-[10px] text-gray-500">9412.47</span><span class="text-[9px] text-[#ff444f]">-0.92%</span></div></div><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-gray-400 transition-transform"><path d="m6 9 6 6 6-6"></path></svg></button></div></div><div class="absolute inset-0 flex flex-col bg-slate-50" bis_skin_checked="1"><div class="flex-1 relative min-h-0" bis_skin_checked="1"><canvas class="absolute inset-0 w-full h-full touch-none" width="548" height="0"></canvas><div class="absolute bottom-2 left-2 flex flex-col gap-1" bis_skin_checked="1"><button class="w-8 h-8 bg-white rounded-lg flex items-center justify-center border border-gray-200 active:scale-95 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus text-gray-500"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button><button class="w-8 h-8 bg-white rounded-lg flex items-center justify-center border border-gray-200 active:scale-95 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-minus text-gray-500"><path d="M5 12h14"></path></svg></button></div><div class="absolute top-2 right-2 px-2 py-1 bg-white rounded border border-gray-200" bis_skin_checked="1"><span class="text-xs text-gray-500">100%</span></div></div></div></div><div class="shrink-0 px-2 py-2 bg-white border-t border-gray-200" bis_skin_checked="1"><div class="flex justify-between items-center" bis_skin_checked="1"><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-0-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#d1d5db" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="87.48078903186138" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">0</span><span class="text-[7px] leading-none" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">11.6%</span></div></div></div><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-1-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#22c55e" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="87.08494835750906" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">1</span><span class="text-[7px] leading-none" style="color: rgb(34, 197, 94); text-shadow: none; transition: color 0.15s ease-out;">12.0%</span></div></div></div><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-2-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#d1d5db" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="88.47039071774216" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">2</span><span class="text-[7px] leading-none" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">10.6%</span></div></div></div><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-3-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#d1d5db" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="90.64751442667989" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">3</span><span class="text-[7px] leading-none" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">8.4%</span></div></div></div><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-4-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#d1d5db" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="87.67870936903753" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">4</span><span class="text-[7px] leading-none" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">11.4%</span></div></div></div><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-5-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#d1d5db" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="89.45999240362295" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">5</span><span class="text-[7px] leading-none" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">9.6%</span></div></div></div><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-6-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#d1d5db" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="90.64751442667989" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">6</span><span class="text-[7px] leading-none" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">8.4%</span></div></div></div><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-7-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#d1d5db" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="89.85583307797526" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">7</span><span class="text-[7px] leading-none" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">9.2%</span></div></div><div class="w-0 h-0 border-l-[4px] border-l-transparent border-r-[4px] border-r-transparent border-t-[5px] mt-0.5 border-t-[#f59e0b]"></div></div><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-8-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#d1d5db" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="88.47039071774216" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">8</span><span class="text-[7px] leading-none" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">10.6%</span></div></div></div><div class="flex flex-col items-center" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="34" height="34" class="transform -rotate-90"><defs><radialGradient id="fillGradient-mobile-9-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="17" cy="17" r="15.75" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2.5" style="transition: fill 0.15s ease-out;"></circle><circle cx="17" cy="17" r="15.75" fill="transparent" stroke="#ff444f" stroke-width="2.5" stroke-dasharray="98.96016858807849" stroke-dashoffset="90.84543476385605" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-xs font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">9</span><span class="text-[7px] leading-none" style="color: rgb(255, 68, 79); text-shadow: none; transition: color 0.15s ease-out;">8.2%</span></div></div></div></div></div><div class="bg-white/95 backdrop-blur-xl border-t border-gray-200" bis_skin_checked="1"><div class="px-3 pt-2.5 pb-2 space-y-2" bis_skin_checked="1"><div class="flex rounded-lg overflow-hidden" bis_skin_checked="1" style="border: 1px solid rgba(0, 0, 0, 0.06); background-color: rgba(0, 0, 0, 0.03);"><button id="modeAutoTop" data-trading-toggle data-trading-mode="AUTO" class="flex-1 py-1.5 text-[10px] font-bold uppercase tracking-wider transition-all" style="background-color: rgb(59, 130, 246); color: rgb(255, 255, 255);">auto</button><button id="modeManualTop" data-trading-toggle data-trading-mode="MANUAL" class="flex-1 py-1.5 text-[10px] font-bold uppercase tracking-wider transition-all" style="background-color: transparent; color: rgb(100, 116, 139);">manual</button></div><div class="flex items-center gap-1.5" bis_skin_checked="1"><button class="w-8 h-8 rounded-lg flex items-center justify-center active:scale-90 transition-all bg-black/[0.04]"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-minus text-gray-500"><path d="M5 12h14"></path></svg></button><div class="flex-1 rounded-xl py-1.5 px-2 cursor-text" bis_skin_checked="1" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(59, 130, 246, 0.02)); border: 1.5px solid rgba(59, 130, 246, 0.15);"><div class="text-[8px] font-bold uppercase tracking-wider text-[#3B82F6] text-center mb-0.5" bis_skin_checked="1">Stake</div><div class="flex items-center justify-center gap-0.5" bis_skin_checked="1"><span class="text-xs font-bold text-[#3B82F6]">$</span><input inputmode="decimal" placeholder="0.10" class="w-full bg-transparent text-center text-lg font-extrabold outline-none text-gray-900" type="text" value="10"></div></div><button class="w-8 h-8 rounded-lg flex items-center justify-center active:scale-90 transition-all bg-black/[0.04]"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus text-gray-500"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button></div><div class="flex gap-1" bis_skin_checked="1"><button class="flex-1 py-1 rounded-md text-[10px] font-bold transition-all active:scale-95" style="background-color: rgba(0, 0, 0, 0.03); color: rgb(148, 163, 184); border: 1px solid rgba(0, 0, 0, 0.06);">$1</button><button class="flex-1 py-1 rounded-md text-[10px] font-bold transition-all active:scale-95" style="background-color: rgba(0, 0, 0, 0.03); color: rgb(148, 163, 184); border: 1px solid rgba(0, 0, 0, 0.06);">$5</button><button class="flex-1 py-1 rounded-md text-[10px] font-bold transition-all active:scale-95" style="background-color: rgba(59, 130, 246, 0.1); color: rgb(59, 130, 246); border: 1px solid rgba(59, 130, 246, 0.3);">$10</button><button class="flex-1 py-1 rounded-md text-[10px] font-bold transition-all active:scale-95" style="background-color: rgba(0, 0, 0, 0.03); color: rgb(148, 163, 184); border: 1px solid rgba(0, 0, 0, 0.06);">$25</button><button class="flex-1 py-1 rounded-md text-[10px] font-bold transition-all active:scale-95" style="background-color: rgba(0, 0, 0, 0.03); color: rgb(148, 163, 184); border: 1px solid rgba(0, 0, 0, 0.06);">$50</button><button class="flex-1 py-1 rounded-md text-[10px] font-bold transition-all active:scale-95" style="background-color: rgba(0, 0, 0, 0.03); color: rgb(148, 163, 184); border: 1px solid rgba(0, 0, 0, 0.06);">$100</button></div><div class="flex gap-1.5" bis_skin_checked="1"><div class="flex-1 rounded-lg px-2 py-1.5 text-center" bis_skin_checked="1" style="background-color: rgba(0, 0, 0, 0.02); border: 1px solid rgba(0, 0, 0, 0.06);"><div class="text-[8px] font-bold uppercase tracking-wider text-emerald-500 mb-0.5" bis_skin_checked="1">Target Profit</div><div class="flex items-center justify-center gap-0.5" bis_skin_checked="1"><span class="text-[10px] text-emerald-500/60">$</span><input class="w-full bg-transparent text-center text-xs font-bold outline-none text-gray-900" min="0" placeholder="0" type="number" value="200"></div></div><div class="flex-1 rounded-lg px-2 py-1.5 text-center" bis_skin_checked="1" style="background-color: rgba(0, 0, 0, 0.02); border: 1px solid rgba(0, 0, 0, 0.06);"><div class="text-[8px] font-bold uppercase tracking-wider text-[#ff444f] mb-0.5" bis_skin_checked="1">Stop Loss</div><div class="flex items-center justify-center gap-0.5" bis_skin_checked="1"><span class="text-[10px] text-[#ff444f]/60">$</span><input class="w-full bg-transparent text-center text-xs font-bold outline-none text-gray-900" min="0" placeholder="0" type="number" value="999"></div></div><div class="flex-1 rounded-lg px-2 py-1.5 text-center" bis_skin_checked="1" style="background-color: rgba(0, 0, 0, 0.02); border: 1px solid rgba(0, 0, 0, 0.06);"><div class="text-[8px] font-bold uppercase tracking-wider text-[#f59e0b] mb-0.5" bis_skin_checked="1">Multiplier</div><div class="flex items-center justify-center gap-0.5" bis_skin_checked="1"><span class="text-[10px] text-[#f59e0b]/60">x</span><input step="0.1" class="w-full bg-transparent text-center text-xs font-bold outline-none text-gray-900" min="0" placeholder="0" type="number" value="2"></div></div></div><div class="flex items-center justify-between px-2.5 py-1.5 rounded-lg" bis_skin_checked="1" style="background-color: rgba(0, 0, 0, 0.02); border: 1px solid rgba(0, 0, 0, 0.06);"><div id="pnlSummary" class="flex items-center justify-between mb-1.5" bis_skin_checked="1"><div class="flex items-center gap-1.5" bis_skin_checked="1"><span class="text-[10px] font-bold uppercase tracking-wider" style="color: rgb(148, 163, 184);">Session</span><span id="pnlStats" class="text-[10px]" style="color: rgb(148, 163, 184);"></span></div><span id="pnlValue" class="text-sm font-extrabold text-emerald-500"></span></div><nav class="shrink-0 grid grid-cols-3 bg-white border-t border-gray-200"><button class="flex flex-col items-center py-3 text-[#3B82F6]"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-no-axes-column"><line x1="18" x2="18" y1="20" y2="10"></line><line x1="12" x2="12" y1="20" y2="4"></line><line x1="6" x2="6" y1="20" y2="14"></line></svg><span class="text-xs mt-1">Trade</span></button><button class="flex flex-col items-center py-3 relative group"><span aria-hidden="true" class="absolute top-1.5 w-10 h-10 rounded-full animate-ping opacity-40 pointer-events-none" style="background: radial-gradient(circle, rgba(244, 114, 182, 0.55), rgba(251, 146, 60, 0) 70%);"></span><div class="relative w-9 h-9 -mt-0.5 rounded-xl flex items-center justify-center shadow-lg" bis_skin_checked="1" style="background: linear-gradient(135deg, rgb(245, 158, 11) 0%, rgb(236, 72, 153) 55%, rgb(139, 92, 246) 100%); box-shadow: rgba(236, 72, 153, 0.55) 0px 6px 18px -6px, rgba(255, 255, 255, 0.12) 0px 0px 0px 1px inset;"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.35)] animate-pulse"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg></div><span class="text-[11px] mt-0.5 font-bold tracking-wide bg-clip-text text-transparent" style="background-image: linear-gradient(135deg, rgb(245, 158, 11), rgb(236, 72, 153), rgb(139, 92, 246));">AI</span></button><button class="flex flex-col items-center py-3 relative text-gray-400"><div class="relative" bis_skin_checked="1"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div><span class="text-xs mt-1">Positions</span></button></nav></div></div></div></div><div class="hidden md:flex h-full flex-col" bis_skin_checked="1"><header class="h-14 bg-white border-b border-gray-200 flex items-center justify-between px-4 sticky top-0 z-50"><div class="flex items-center gap-4" bis_skin_checked="1"><div class="flex items-center gap-2" bis_skin_checked="1"><div class="w-8 h-8 rounded-full bg-gradient-to-br from-[#3B82F6] to-[#00d4aa] flex items-center justify-center" bis_skin_checked="1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up text-white"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg></div></div><nav class="flex items-center gap-1"><button class="flex items-center gap-2 px-3 py-2 rounded hover:bg-gray-100 text-gray-600 hover:text-gray-900 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-house"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg><span class="text-sm">Trader's Hub</span></button><button class="flex items-center gap-2 px-3 py-2 rounded hover:bg-gray-100 text-gray-600 hover:text-gray-900 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-arrow-down"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8"></path><path d="m8 12 4 4 4-4"></path></svg><span class="text-sm">Deposit</span></button><button class="flex items-center gap-2 px-3 py-2 rounded hover:bg-gray-100 text-gray-600 hover:text-gray-900 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-arrow-up"><circle cx="12" cy="12" r="10"></circle><path d="m16 12-4-4-4 4"></path><path d="M12 16V8"></path></svg><span class="text-sm">Withdraw</span></button><button class="flex items-center gap-2 px-3 py-2 rounded hover:bg-gray-100 text-gray-600 hover:text-gray-900 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-history"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path><path d="M12 7v5l4 2"></path></svg><span class="text-sm">History</span></button><button class="flex items-center gap-2 px-3 py-2 rounded hover:bg-gray-100 text-gray-600 hover:text-gray-900 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-square"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg><span class="text-sm">Chat</span></button><div class="flex items-center gap-2 px-3 py-2 ml-2 rounded bg-gray-100 hover:bg-gray-200 cursor-pointer border border-gray-200" bis_skin_checked="1"><div class="w-6 h-6 rounded bg-[#3B82F6] flex items-center justify-center text-xs font-bold text-white" bis_skin_checked="1">TO</div><span id="profileDisplay" class="text-sm font-medium text-gray-900">TagOption Trader</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-gray-400"><path d="m6 9 6 6 6-6"></path></svg></div></nav></div><div class="flex items-center gap-3" bis_skin_checked="1"><button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold text-white transition-all active:scale-95" title="AI Entry Scanner" style="background: linear-gradient(135deg, rgb(59, 130, 246), rgb(139, 92, 246)); box-shadow: rgba(59, 130, 246, 0.35) 0px 2px 10px;"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path><path d="M20 3v4"></path><path d="M22 5h-4"></path><path d="M4 17v2"></path><path d="M5 18H3"></path></svg>AI</button><button class="p-2 rounded bg-gray-100 hover:bg-gray-200 border border-gray-200 transition-colors" title="Mute Sounds"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume2 text-[#3B82F6]"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"></path><path d="M16 9a5 5 0 0 1 0 6"></path><path d="M19.364 18.364a9 9 0 0 0 0-12.728"></path></svg></button><button class="p-2 rounded bg-gray-100 hover:bg-gray-200 border border-gray-200 transition-colors" title="Switch to Dark Mode"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-moon text-gray-600"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg></button><div class="relative" bis_skin_checked="1"><button class="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-gray-100 border border-gray-200 hover:bg-gray-200 transition-colors"><div class="w-7 h-7 rounded-lg flex items-center justify-center text-xs font-bold transition-all bg-[#ff444f] text-white shadow-lg shadow-[#ff444f]/30" bis_skin_checked="1">D</div><div class="flex items-center gap-2" bis_skin_checked="1"><span class="text-sm font-bold text-[#ff444f]">$ 9,989.48</span><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-gray-400"><path d="m6 9 6 6 6-6"></path></svg></div></button></div><button class="px-5 py-2 bg-[#3B82F6] hover:bg-[#2563EB] rounded-lg text-sm font-semibold text-white transition-all shadow-lg shadow-[#3B82F6]/25">Deposit</button><div class="relative" bis_skin_checked="1"><button class="relative p-2 rounded hover:bg-gray-200 "><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell text-gray-500"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path></svg></button></div><div class="relative" bis_skin_checked="1"><button class="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center border border-gray-200 hover:bg-gray-200 transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user text-gray-500"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></button></div></div></header><div class="flex-1 flex overflow-hidden" bis_skin_checked="1"><aside class="w-[280px] bg-white border-r border-gray-200 flex flex-col"><div class="border-b border-gray-200" bis_skin_checked="1"><div class="flex" bis_skin_checked="1"><button id="noticeTabOpen" data-tab="OPEN" class="flex-1 py-3 text-xs font-medium transition-colors relative text-[#3B82F6]">Open<div class="absolute bottom-0 left-0 right-0 h-0.5 bg-[#3B82F6]" bis_skin_checked="1"></div></button><button id="noticeTabClosed" data-tab="CLOSED" class="flex-1 py-3 text-xs font-medium transition-colors relative text-gray-400 hover:text-gray-700">Closed</button><button id="noticeTabTransactions" data-tab="TRANSACTIONS" class="flex-1 py-3 text-xs font-medium transition-colors relative text-gray-400 hover:text-gray-700">Transactions</button></div></div><div id="tradenoticeboard" class="flex-1 overflow-y-auto" bis_skin_checked="1">
+          <div bis_skin_checked="1" class="flex flex-col items-center justify-center py-12 px-4">
+            <div class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center mb-3" bis_skin_checked="1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot text-gray-400"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="1"></circle></svg>
+            </div>
+            <p class="text-sm font-medium text-gray-900 mb-1">No open positions</p>
+            <p class="text-xs text-gray-500 text-center">Your active trades will appear here.</p>
+          </div>
+        </div><div class="px-4 py-3 border-t border-gray-200 bg-gray-50" bis_skin_checked="1"><div class="mb-3 pb-3 border-b border-gray-200" bis_skin_checked="1"><div class="flex items-center justify-between mb-1" bis_skin_checked="1"><span class="text-xs font-medium text-gray-400">Session</span><span id="sidebarSessionStats" class="text-xs text-gray-400">W0 / L0</span></div><div class="flex items-center justify-between" bis_skin_checked="1"><span class="text-sm text-gray-400">Session P/L:</span><span id="sidebarSessionPnl" class="text-sm font-bold text-emerald-500">$0.00 USD</span></div></div><div class="flex items-center justify-between text-xs" bis_skin_checked="1"><span id="sidebarOpenPositions" class="text-gray-400">0 open positions</span></div></div></aside><div class="flex-1 flex flex-col bg-slate-50" bis_skin_checked="1"><div class="flex-1 relative" bis_skin_checked="1"><div class="absolute top-3 left-14 z-20" bis_skin_checked="1"><div class="relative" bis_skin_checked="1"><button class="flex items-center gap-2 px-3 py-2 rounded-lg bg-white border border-gray-200 shadow-lg hover:shadow-xl transition-all"><div class="w-7 h-7 rounded-lg bg-gray-100 flex items-center justify-center" bis_skin_checked="1"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-no-axes-column text-[#4bb4b3]"><line x1="18" x2="18" y1="20" y2="10"></line><line x1="12" x2="12" y1="20" y2="4"></line><line x1="6" x2="6" y1="20" y2="14"></line></svg></div><div class="flex flex-col items-start" bis_skin_checked="1"><span class="text-sm font-medium text-gray-900">Volatility 10 (1s) Index</span><div class="flex items-center gap-1" bis_skin_checked="1"><span class="text-xs text-gray-900">9412.47</span><span class="text-[10px] text-[#ff444f]">87.53 (-0.92%)</span><svg xmlns="http://www.w3.org/2000/svg" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up text-[#ff444f] rotate-180"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg></div></div><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down text-gray-400 transition-transform"><path d="m6 9 6 6 6-6"></path></svg></button></div></div><div class="absolute left-3 top-3 flex flex-col gap-1 z-10 bg-white rounded-lg p-1 border border-gray-200" bis_skin_checked="1"><button class="w-7 h-7 rounded flex items-center justify-center transition-colors bg-[#4bb4b3]/20 text-[#4bb4b3]" title="1 Tick"><span class="text-[10px] font-bold">1T</span></button><button class="w-7 h-7 rounded flex items-center justify-center transition-colors hover:bg-gray-200 text-gray-500 hover:text-gray-900" title="Line"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg></button><button class="w-7 h-7 rounded flex items-center justify-center transition-colors hover:bg-gray-200 text-gray-500 hover:text-gray-900" title="Candle"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chart-no-axes-column"><line x1="18" x2="18" y1="20" y2="10"></line><line x1="12" x2="12" y1="20" y2="4"></line><line x1="6" x2="6" y1="20" y2="14"></line></svg></button><button class="w-7 h-7 rounded flex items-center justify-center transition-colors hover:bg-gray-200 text-gray-500 hover:text-gray-900" title="Draw"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pen-tool"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"></path><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"></path><path d="m2.3 2.3 7.286 7.286"></path><circle cx="11" cy="11" r="2"></circle></svg></button><button class="w-7 h-7 rounded flex items-center justify-center transition-colors hover:bg-gray-200 text-gray-500 hover:text-gray-900" title="Export"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-download"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg></button></div><div class="absolute left-3 bottom-20 flex flex-col gap-1 z-10" bis_skin_checked="1"><button class="w-8 h-8 bg-white hover:bg-gray-200 rounded flex items-center justify-center transition-colors border border-gray-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus text-gray-500"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button><button class="w-8 h-8 bg-white hover:bg-gray-200 rounded flex items-center justify-center transition-colors border border-gray-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-crosshair text-gray-500"><circle cx="12" cy="12" r="10"></circle><line x1="22" x2="18" y1="12" y2="12"></line><line x1="6" x2="2" y1="12" y2="12"></line><line x1="12" x2="12" y1="6" y2="2"></line><line x1="12" x2="12" y1="22" y2="18"></line></svg></button><button class="w-8 h-8 bg-white hover:bg-gray-200 rounded flex items-center justify-center transition-colors border border-gray-200"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-minus text-gray-500"><path d="M5 12h14"></path></svg></button></div><div class="absolute top-3 right-3 px-2 py-1 bg-white rounded border border-gray-200 z-10" bis_skin_checked="1"><span class="text-xs text-gray-500">50%</span></div><canvas class="w-full h-full cursor-grab active:cursor-grabbing" width="0" height="0" style="display: block;"></canvas><div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex flex-col items-center" bis_skin_checked="1"><div class="flex items-center gap-1.5" bis_skin_checked="1"><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-0-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#d1d5db" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="124.97255575980198" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">0</span><span class="text-[9px]" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">11.6%</span></div></div></div><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-1-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#4bb4b3" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="124.40706908215581" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">1</span><span class="text-[9px]" style="color: rgb(75, 180, 179); text-shadow: none; transition: color 0.15s ease-out;">12.0%</span></div></div></div><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-2-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#d1d5db" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="126.38627245391739" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">2</span><span class="text-[9px]" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">10.6%</span></div></div></div><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-3-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#d1d5db" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="129.49644918097127" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">3</span><span class="text-[9px]" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">8.4%</span></div></div></div><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-4-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#d1d5db" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="125.25529909862506" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">4</span><span class="text-[9px]" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">11.4%</span></div></div></div><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-5-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#d1d5db" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="127.79998914803278" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">5</span><span class="text-[9px]" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">9.6%</span></div></div></div><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-6-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#d1d5db" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="129.49644918097127" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">6</span><span class="text-[9px]" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">8.4%</span></div></div></div><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-7-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#d1d5db" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="128.36547582567894" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">7</span><span class="text-[9px]" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">9.2%</span></div></div><div class="w-0 h-0 border-l-[5px] border-l-transparent border-r-[5px] border-r-transparent border-t-[6px] mt-1 border-t-[#f59e0b]"></div></div><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-8-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#d1d5db" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="126.38627245391739" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">8</span><span class="text-[9px]" style="color: rgb(107, 114, 128); text-shadow: none; transition: color 0.15s ease-out;">10.6%</span></div></div></div><div class="flex flex-col items-center relative" bis_skin_checked="1"><div class="relative" bis_skin_checked="1" style="transform: scale(1); filter: none; transition: transform 0.15s ease-out, filter 0.15s ease-out;"><svg width="48" height="48" class="transform -rotate-90"><defs><radialGradient id="fillGradient-desktop-9-none"><stop offset="0%" stop-color="transparent" stop-opacity="0"></stop><stop offset="100%" stop-color="transparent" stop-opacity="0"></stop></radialGradient></defs><circle cx="24" cy="24" r="22.5" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="3" style="transition: fill 0.15s ease-out;"></circle><circle cx="24" cy="24" r="22.5" fill="transparent" stroke="#ff444f" stroke-width="3" stroke-dasharray="141.3716694115407" stroke-dashoffset="129.77919251979435" stroke-linecap="round" style="transition: stroke 0.15s ease-out;"></circle></svg><div class="absolute inset-0 flex flex-col items-center justify-center" bis_skin_checked="1"><span class="text-sm font-bold" style="color: rgb(17, 24, 39); text-shadow: none; transition: color 0.15s ease-out;">9</span><span class="text-[9px]" style="color: rgb(255, 68, 79); text-shadow: none; transition: color 0.15s ease-out;">8.2%</span></div></div></div></div></div></div></div><aside class="w-[310px] flex flex-col border-l" style="background-color: rgb(255, 255, 255); border-color: rgb(226, 232, 240);"><div class="flex-1 overflow-y-auto min-h-0" bis_skin_checked="1"><div class="px-3 pt-3" bis_skin_checked="1"><div class="flex items-center justify-between mb-1.5" bis_skin_checked="1"><span class="text-[10px] font-bold uppercase tracking-wider" style="color: rgb(148, 163, 184);">Trading Mode</span><span class="text-[10px]" style="color: rgb(148, 163, 184);">Bot places trades · martingale + targets</span></div><div class="flex rounded-lg overflow-hidden" bis_skin_checked="1" style="border: 1px solid rgb(226, 232, 240); background-color: rgb(241, 245, 249);"><button id="modeAutoSidebar" data-trading-toggle data-trading-mode="AUTO" class="flex-1 py-2 text-[11px] font-bold uppercase tracking-wider transition-all" style="background-color: rgb(59, 130, 246); color: rgb(255, 255, 255);">auto</button><button id="modeManualSidebar" data-trading-toggle data-trading-mode="MANUAL" class="flex-1 py-2 text-[11px] font-bold uppercase tracking-wider transition-all" style="background-color: transparent; color: rgb(100, 116, 139);">manual</button></div></div><div id="tetra" class="flex px-3 pt-3 gap-1" bis_skin_checked="1"></div><div class="px-3 pt-4 pb-2" bis_skin_checked="1"><div class="flex items-center justify-between mb-2" bis_skin_checked="1"><span class="text-[11px] font-semibold uppercase tracking-wider" style="color: rgb(148, 163, 184);">Stake Amount</span><div class="flex rounded-md overflow-hidden" bis_skin_checked="1" style="border: 1px solid rgb(226, 232, 240);"><button class="px-2.5 py-0.5 text-[10px] font-semibold capitalize transition-all" style="background-color: rgb(59, 130, 246); color: rgb(255, 255, 255);">stake</button><button class="px-2.5 py-0.5 text-[10px] font-semibold capitalize transition-all" style="background-color: transparent; color: rgb(148, 163, 184);">payout</button></div></div><div id="amountbx" class="relative rounded-2xl p-1 mb-2" bis_skin_checked="1" style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(59, 130, 246, 0.02)); border: 1px solid rgba(59, 130, 246, 0.15);"></div><div class="flex gap-1.5 mb-3" bis_skin_checked="1"><button class="flex-1 py-1.5 rounded-lg text-[11px] font-bold transition-all active:scale-95" style="background-color: rgb(241, 245, 249); color: rgb(148, 163, 184); border: 1px solid rgb(226, 232, 240);">$1</button><button class="flex-1 py-1.5 rounded-lg text-[11px] font-bold transition-all active:scale-95" style="background-color: rgb(241, 245, 249); color: rgb(148, 163, 184); border: 1px solid rgb(226, 232, 240);">$5</button><button class="flex-1 py-1.5 rounded-lg text-[11px] font-bold transition-all active:scale-95" style="background-color: rgba(59, 130, 246, 0.1); color: rgb(59, 130, 246); border: 1px solid rgba(59, 130, 246, 0.3);">$10</button><button class="flex-1 py-1.5 rounded-lg text-[11px] font-bold transition-all active:scale-95" style="background-color: rgb(241, 245, 249); color: rgb(148, 163, 184); border: 1px solid rgb(226, 232, 240);">$25</button><button class="flex-1 py-1.5 rounded-lg text-[11px] font-bold transition-all active:scale-95" style="background-color: rgb(241, 245, 249); color: rgb(148, 163, 184); border: 1px solid rgb(226, 232, 240);">$50</button><button class="flex-1 py-1.5 rounded-lg text-[11px] font-bold transition-all active:scale-95" style="background-color: rgb(241, 245, 249); color: rgb(148, 163, 184); border: 1px solid rgb(226, 232, 240);">$100</button></div><div class="flex items-center justify-between px-3 py-2 rounded-lg" bis_skin_checked="1" style="background-color: rgb(241, 245, 249); border: 1px solid rgb(226, 232, 240);"><span class="text-[11px] font-medium" style="color: rgb(148, 163, 184);">Payout</span><span class="text-sm font-bold" style="color: rgb(15, 23, 42);">19.52 <span class="text-[10px] font-medium" style="color: rgb(148, 163, 184);">USD</span></span></div></div><div class="px-3 pb-2" bis_skin_checked="1"><div class="grid grid-cols-3 gap-2" bis_skin_checked="1"><div class="rounded-xl p-2.5 text-center" bis_skin_checked="1" style="background-color: rgb(241, 245, 249); border: 1px solid rgb(226, 232, 240);"><div class="flex items-center justify-center gap-1 mb-1.5" bis_skin_checked="1"><svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target text-emerald-500"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg><span class="text-[9px] font-semibold uppercase tracking-wider" style="color: rgb(16, 185, 129);">Target Profit</span></div><div class="relative" bis_skin_checked="1"><span class="absolute left-1.5 top-1/2 -translate-y-1/2 text-[10px]" style="color: rgb(148, 163, 184);">$</span><input class="w-full bg-transparent text-center text-sm font-bold outline-none py-1 rounded-md transition-colors" min="0" placeholder="0" type="number" value="200" style="color: rgb(15, 23, 42); background-color: rgba(0, 0, 0, 0.03);"></div></div><div class="rounded-xl p-2.5 text-center" bis_skin_checked="1" style="background-color: rgb(241, 245, 249); border: 1px solid rgb(226, 232, 240);"><div class="flex items-center justify-center gap-1 mb-1.5" bis_skin_checked="1"><svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert text-[#ff444f]"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg><span class="text-[9px] font-semibold uppercase tracking-wider" style="color: rgb(255, 68, 79);">Stop Loss</span></div><div class="relative" bis_skin_checked="1"><span class="absolute left-1.5 top-1/2 -translate-y-1/2 text-[10px]" style="color: rgb(148, 163, 184);">$</span><input class="w-full bg-transparent text-center text-sm font-bold outline-none py-1 rounded-md transition-colors" min="0" placeholder="0" type="number" value="999" style="color: rgb(15, 23, 42); background-color: rgba(0, 0, 0, 0.03);"></div></div><div class="rounded-xl p-2.5 text-center" bis_skin_checked="1" style="background-color: rgb(241, 245, 249); border: 1px solid rgb(226, 232, 240);"><div class="flex items-center justify-center gap-1 mb-1.5" bis_skin_checked="1"><svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-down text-[#f59e0b]"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"></polyline><polyline points="16 17 22 17 22 11"></polyline></svg><span class="text-[9px] font-semibold uppercase tracking-wider" style="color: rgb(245, 158, 11);">Multiplier</span></div><div class="relative" bis_skin_checked="1"><span class="absolute left-1.5 top-1/2 -translate-y-1/2 text-[10px]" style="color: rgb(148, 163, 184);">x</span><input step="0.1" class="w-full bg-transparent text-center text-sm font-bold outline-none py-1 rounded-md transition-colors" min="0" placeholder="0" type="number" value="2" style="color: rgb(15, 23, 42); background-color: rgba(0, 0, 0, 0.03);"></div></div></div></div><div class="px-3 pb-2" bis_skin_checked="1"><div class="rounded-xl px-3 py-2.5" bis_skin_checked="1" style="background-color: rgb(241, 245, 249); border: 1px solid rgb(226, 232, 240);"><div id="pnlSummary" class="flex items-center justify-between mb-1.5" bis_skin_checked="1"><div class="flex items-center gap-1.5" bis_skin_checked="1"><span class="text-[10px] font-bold uppercase tracking-wider" style="color: rgb(148, 163, 184);">Session</span><span id="pnlStats" class="text-[10px]" style="color: rgb(148, 163, 184);"></span></div><span id="pnlValue" class="text-sm font-extrabold text-emerald-500"></span></div></div></div></div><div id="tradesbmt" class="shrink-0 p-4 space-y-2.5" bis_skin_checked="1" style="border-top: 1px solid rgb(226, 232, 240);"></div></aside></div></div></div><script>
+              window.__pwaPrompt = null;
+              window.addEventListener('beforeinstallprompt', function(e) {
+                e.preventDefault();
+                window.__pwaPrompt = e;
+                console.log('[PWA] Install prompt captured');
+              });
+              
+              
+
+              const tradesbmt = document.getElementById("tradesbmt");
+
+              tradesbmt.innerHTML = `
+              <div style="display:flex;flex-direction:column;gap:10px;">
+
+                <button type="button" id="trade-even"
+                  class="w-full flex items-center justify-between py-3.5 px-4 rounded-xl font-medium text-sm transition-all"
+                  style="background:linear-gradient(135deg,rgba(34,197,94,0.08),transparent);
+                        border:1.5px solid rgba(34,197,94,0.25);
+                        color:#0f172a;">
+
+                  <div class="flex items-center gap-2.5">
+                    <span class="font-semibold">Even</span>
+                  </div>
+
+                  <div class="text-right">
+                    <div style="font-size:11px;color:#64748b;">19.52 USD</div>
+                    <div style="font-size:12px;font-weight:bold;color:#22c55e;">95.22%</div>
+                  </div>
+
+                </button>
+
+                <button type="button" id="trade-odd"
+                  class="w-full flex items-center justify-between py-3.5 px-4 rounded-xl font-medium text-sm transition-all"
+                  style="background:linear-gradient(135deg,rgba(255,68,79,0.08),transparent);
+                        border:1.5px solid rgba(255,68,79,0.25);
+                        color:#0f172a;">
+
+                  <div class="flex items-center gap-2.5">
+                    <span class="font-semibold">Odd</span>
+                  </div>
+
+                  <div class="text-right">
+                    <div style="font-size:11px;color:#64748b;">19.52 USD</div>
+                    <div style="font-size:12px;font-weight:bold;color:#ff444f;">95.22%</div>
+                  </div>
+
+                </button>
+
+                <div id="autoStatusMessage" style="min-height:18px;font-size:12px;color:#0f172a;text-align:center;padding:0 4px;"></div>
+
+                <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;">
+                  <label style="display:flex;flex-direction:column;gap:6px;font-size:11px;color:#475569;">
+                    <span style="font-weight:700;">Target Profit</span>
+                    <input id="targetProfitInput" type="number" min="0" value="200" step="0.1"
+                      style="width:100%;padding:0.65rem 0.75rem;border:1px solid rgba(148,163,184,0.2);border-radius:0.75rem;background:rgba(249,250,251,0.9);text-align:center;font-weight:700;color:#0f172a;" />
+                  </label>
+                  <label style="display:flex;flex-direction:column;gap:6px;font-size:11px;color:#475569;">
+                    <span style="font-weight:700;">Stop Loss</span>
+                    <input id="stopLossInput" type="number" min="0" value="999" step="0.1"
+                      style="width:100%;padding:0.65rem 0.75rem;border:1px solid rgba(248,113,113,0.25);border-radius:0.75rem;background:rgba(254,242,242,0.9);text-align:center;font-weight:700;color:#0f172a;" />
+                  </label>
+                  <label style="display:flex;flex-direction:column;gap:6px;font-size:11px;color:#475569;">
+                    <span style="font-weight:700;">Multiplier</span>
+                    <input id="multiplierInput" type="number" min="1" value="2" step="0.1"
+                      style="width:100%;padding:0.65rem 0.75rem;border:1px solid rgba(245,158,11,0.25);border-radius:0.75rem;background:rgba(255,251,235,0.9);text-align:center;font-weight:700;color:#0f172a;" />
+                  </label>
+                </div>
+
+              </div>
+              `;
+
+              const tradeButtons = [];
+              const API_BASE_URL = (window.location.protocol === 'http:' || window.location.protocol === 'https:')
+                ? `${window.location.origin}/api`
+                : 'http://127.0.0.1:3000/api';
+              const TRADE_API_ENDPOINT = `${API_BASE_URL}/trades`;
+
+              function setTradeButtonsBusy(isBusy) {
+                tradeButtons.forEach((button) => {
+                  if (button) {
+                    button.disabled = isBusy;
+                    button.style.opacity = isBusy ? '0.65' : '';
+                    button.style.cursor = isBusy ? 'not-allowed' : '';
+                  }
+                });
+              }
+
+              async function submitTrade(contract, options = {}) {
+                const amountInput = document.getElementById("amountInput");
+                const stake = Number(options.stakeOverride ?? parseFloat(amountInput?.value || '0'));
+
+                if (!amountInput || Number.isNaN(stake) || stake <= 0) {
+                  showToast('Enter a valid stake amount before placing a trade.', true);
+                  return null;
+                }
+
+                const expiry_id = 1;
+                const payload = {
+                  user_id: null,
+                  expiry_id,
+                  trade_type: contract,
+                  stake
+                };
+
+                if (amountInput && options.stakeOverride != null) {
+                  amountInput.value = stake.toFixed(2);
+                }
+
+                console.log("Submitting trade:", payload, TRADE_API_ENDPOINT);
+                setTradeButtonsBusy(true);
+
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 10000);
+
+                try {
+                  const response = await fetch(TRADE_API_ENDPOINT, {
+                    method: "POST",
+                    headers: {
+                      "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify(payload),
+                    signal: controller.signal
+                  });
+
+                  clearTimeout(timeoutId);
+                  console.log("Response status:", response.status);
+
+                  const result = await response.json();
+                  console.log("Trade result:", result);
+
+                  if (!response.ok) {
+                    console.error("Trade submission failed:", result);
+                    showToast("Trade failed: " + (result.error || "Unknown error"), true);
+                    return null;
+                  }
+
+                  return result.trade_id || null;
+                } catch (err) {
+                  clearTimeout(timeoutId);
+                  console.error("Trade failed:", err);
+                  showToast("Trade failed: " + (err.name === 'AbortError' ? 'Request timed out' : err.message), true);
+                  return null;
+                } finally {
+                  setTradeButtonsBusy(false);
+                  updateAutoButtons();
+                }
+              }
+
+              const tradeEvenButton = document.getElementById("trade-even");
+              const tradeOddButton = document.getElementById("trade-odd");
+
+              let tradingMode = 'AUTO';
+              let autoRunning = false;
+              let autoContract = null;
+              let autoSessionWins = 0;
+              let autoSessionLosses = 0;
+              let autoSessionPNL = 0;
+              const tradingModeButtons = Array.from(document.querySelectorAll('[data-trading-toggle]'));
+
+              function updateTradingModeUI() {
+                tradingModeButtons.forEach((button) => {
+                  const mode = button.dataset.tradingMode;
+                  if (!mode) return;
+                  const active = mode === tradingMode;
+                  button.style.backgroundColor = active ? '#3B82F6' : 'transparent';
+                  button.style.color = active ? '#ffffff' : '#64748b';
+                });
+              }
+
+              function updateAutoButtons() {
+                const evenLabel = tradeEvenButton.querySelector('.font-semibold');
+                const oddLabel = tradeOddButton.querySelector('.font-semibold');
+                const activeEven = tradingMode === 'AUTO' && autoRunning && autoContract === 'EVEN';
+                const activeOdd = tradingMode === 'AUTO' && autoRunning && autoContract === 'ODD';
+
+                if (evenLabel) {
+                  evenLabel.textContent = activeEven ? 'Stop' : 'Even';
+                }
+                if (oddLabel) {
+                  oddLabel.textContent = activeOdd ? 'Stop' : 'Odd';
+                }
+
+                tradeEvenButton.disabled = activeOdd;
+                tradeOddButton.disabled = activeEven;
+                tradeEvenButton.style.opacity = activeOdd ? '0.55' : '';
+                tradeOddButton.style.opacity = activeEven ? '0.55' : '';
+
+                tradeEvenButton.style.border = activeEven ? '1.5px solid rgba(59, 130, 246, 0.45)' : '1.5px solid rgba(34,197,94,0.25)';
+                tradeOddButton.style.border = activeOdd ? '1.5px solid rgba(59, 130, 246, 0.45)' : '1.5px solid rgba(255,68,79,0.25)';
+
+                tradeEvenButton.style.background = activeEven ? 'linear-gradient(135deg,rgba(59,130,246,0.12),transparent)' : 'linear-gradient(135deg,rgba(34,197,94,0.08),transparent)';
+                tradeOddButton.style.background = activeOdd ? 'linear-gradient(135deg,rgba(59,130,246,0.12),transparent)' : 'linear-gradient(135deg,rgba(255,68,79,0.08),transparent)';
+              }
+
+              function updateAutoStatusMessage(message, isError = false) {
+                const messageElement = document.getElementById('autoStatusMessage');
+                if (!messageElement) return;
+                messageElement.textContent = message || '';
+                messageElement.style.color = isError ? '#b91c1c' : '#166534';
+              }
+
+              function updateAutoSessionStats(wins, losses, pnl) {
+                autoSessionWins = Number(wins || 0);
+                autoSessionLosses = Number(losses || 0);
+                autoSessionPNL = Number(pnl || 0);
+                const profitValue = Number(pnl || 0);
+                const statsEl = document.getElementById('autoStatusOverlayStats');
+                if (statsEl) {
+                  statsEl.textContent = `W${autoSessionWins} L${autoSessionLosses} PNL $${profitValue.toFixed(2)}`;
+                }
+              }
+
+              function showAutoRunningOverlay() {
+                const overlay = document.getElementById('autoStatusOverlay');
+                const card = document.getElementById('autoStatusOverlayCard');
+                const title = document.getElementById('autoStatusOverlayTitle');
+                const icon = document.getElementById('autoStatusOverlayIcon');
+                if (!overlay || !card || !title || !icon) return;
+                
+                autoSessionWins = 0;
+                autoSessionLosses = 0;
+                autoSessionPNL = 0;
+                
+                const theme = { bg: '#ecfdf5', border: '#10b981', text: '#14532d', icon: '⚙️' };
+                card.style.background = theme.bg;
+                card.style.border = `1px solid ${theme.border}`;
+                title.style.color = theme.text;
+                icon.textContent = theme.icon;
+                icon.style.color = theme.text;
+                
+                title.textContent = 'Auto trading in progress...';
+                updateAutoSessionStats(0, 0, 0);
+                overlay.style.display = 'flex';
+              }
+
+              function showAutoStoppedOverlay(reason, totalProfit) {
+                const overlay = document.getElementById('autoStatusOverlay');
+                const card = document.getElementById('autoStatusOverlayCard');
+                const title = document.getElementById('autoStatusOverlayTitle');
+                const messageEl = document.getElementById('autoStatusOverlayMessage');
+                const icon = document.getElementById('autoStatusOverlayIcon');
+                const btn = document.getElementById('autoStatusContinueBtn');
+                if (!overlay || !card || !title || !messageEl || !icon || !btn) return;
+
+                const profitValue = Number(totalProfit || 0);
+                const isWin = profitValue >= 0;
+                const theme = isWin
+                  ? { bg: '#ecfdf5', border: '#10b981', text: '#14532d', icon: '✅' }
+                  : { bg: '#fee2e2', border: '#ef4444', text: '#7f1d1d', icon: '⚠️' };
+
+                card.style.background = theme.bg;
+                card.style.border = `1px solid ${theme.border}`;
+                title.style.color = theme.text;
+                icon.textContent = theme.icon;
+                icon.style.color = theme.text;
+                messageEl.style.color = theme.text;
+                overlay.style.display = 'flex';
+
+                title.textContent = isWin
+                  ? 'Auto stopped: Target profit reached'
+                  : 'Auto stopped: Stop loss reached';
+                messageEl.textContent = profitValue >= 0
+                  ? `Total profit: $${profitValue.toFixed(2)}`
+                  : `Total loss: $${Math.abs(profitValue).toFixed(2)}`;
+
+                // Continue just closes the overlay; it does not restart auto trading
+                btn.onclick = function (e) {
+                  e.stopPropagation();
+                  overlay.style.display = 'none';
+                };
+              }
+
+              function hideAutoStatusOverlay() {
+                const overlay = document.getElementById('autoStatusOverlay');
+                if (overlay) overlay.style.display = 'none';
+              }
+
+              async function restartAutoFromLastConfig() {
+                try {
+                  const payload = window.lastAutoConfig || null;
+                  if (!payload) {
+                    // fallback to using current form values
+                    await sendBackendAutoCommand('START', autoContract || null);
+                    return;
+                  }
+                  // ensure action is START
+                  payload.action = 'START';
+                  const res = await fetch(`${API_BASE_URL}/auto`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                  });
+                  const data = await res.json().catch(() => ({}));
+                  if (!res.ok) {
+                    showToast(data.error || 'Failed to restart auto', true);
+                    return;
+                  }
+                  autoRunning = data.enabled;
+                  autoContract = data.enabled ? data.trade_type : null;
+                  updateAutoButtons();
+                  if (autoRunning) {
+                    updateAutoStatusMessage(`Auto running ${autoContract} · TP $${payload.target_profit} · SL $${payload.stop_loss} · x${payload.multiplier}`);
+                  }
+                } catch (e) {
+                  console.error('Restart auto failed', e);
+                  showToast('Failed to restart auto', true);
+                }
+              }
+
+              // Simple non-blocking toast notifications (replaces alert)
+              function showToast(message, isError = false, timeout = 4000) {
+                let container = document.getElementById('toastContainer');
+                if (!container) {
+                  container = document.createElement('div');
+                  container.id = 'toastContainer';
+                  container.style.position = 'fixed';
+                  container.style.top = '18px';
+                  container.style.right = '18px';
+                  container.style.zIndex = '10000';
+                  container.style.display = 'flex';
+                  container.style.flexDirection = 'column';
+                  container.style.gap = '10px';
+                  document.body.appendChild(container);
+                }
+                const toast = document.createElement('div');
+                toast.className = 'custom-toast';
+                toast.style.minWidth = '220px';
+                toast.style.maxWidth = '360px';
+                toast.style.padding = '12px 14px';
+                toast.style.borderRadius = '12px';
+                toast.style.boxShadow = '0 8px 30px rgba(2,6,23,0.4)';
+                toast.style.fontSize = '14px';
+                toast.style.color = isError ? '#7f1d1d' : '#064e3b';
+                toast.style.background = isError ? '#fee2e2' : '#ecfdf5';
+                toast.style.border = isError ? '1px solid #ef4444' : '1px solid #10b981';
+                toast.style.display = 'flex';
+                toast.style.alignItems = 'center';
+                toast.style.gap = '10px';
+                toast.style.cursor = 'pointer';
+                toast.textContent = message;
+                toast.onclick = () => { toast.remove(); };
+                container.appendChild(toast);
+                setTimeout(() => { try { toast.remove(); } catch (e) {} }, timeout);
+                return toast;
+              }
+
+              let tradeNotices = new Map();
+              let tradeNoticeOrder = [];
+
+              function updateSessionStatsPanel(wins, losses, pnl) {
+                const winsValue = Number(wins || 0);
+                const lossesValue = Number(losses || 0);
+                const pnlValue = Number(pnl || 0);
+                const statsText = `W${winsValue} L${lossesValue}`;
+                const pnlText = `PNL $${pnlValue.toFixed(2)}`;
+                const statElements = document.querySelectorAll('#pnlStats');
+                const pnlElements = document.querySelectorAll('#pnlValue');
+                statElements.forEach((el) => { el.textContent = statsText; });
+                pnlElements.forEach((el) => {
+                  el.textContent = pnlText;
+                  el.style.color = pnlValue >= 0 ? '#16a34a' : '#dc2626';
+                });
+                updateSidebarSessionSummary(winsValue, lossesValue, pnlValue);
+              }
+
+              function getOpenPositionCount() {
+                if (!tradeNotices || typeof tradeNotices.values !== 'function') return 0;
+                return Array.from(tradeNotices.values()).filter((item) => String(item.status || '').toUpperCase() === 'OPEN').length;
+              }
+
+              function updateSidebarSessionSummary(wins, losses, pnl, openPositions = null) {
+                const statsEl = document.getElementById('sidebarSessionStats');
+                const pnlEl = document.getElementById('sidebarSessionPnl');
+                const openEl = document.getElementById('sidebarOpenPositions');
+                const winsValue = Number(wins || 0);
+                const lossesValue = Number(losses || 0);
+                const pnlValue = Number(pnl || 0);
+                if (statsEl) {
+                  statsEl.textContent = `W${winsValue} / L${lossesValue}`;
+                }
+                if (pnlEl) {
+                  pnlEl.textContent = `${pnlValue >= 0 ? '+' : '-'}$${Math.abs(pnlValue).toFixed(2)} USD`;
+                  pnlEl.style.color = pnlValue >= 0 ? '#16a34a' : '#dc2626';
+                }
+                if (openEl) {
+                  const count = openPositions === null ? getOpenPositionCount() : Number(openPositions || 0);
+                  openEl.textContent = `${count} open position${count === 1 ? '' : 's'}`;
+                }
+              }
+
+              function updatePnLPanel(statsText, pnlText, isProfit = true) {
+                const statsElements = document.querySelectorAll('#pnlStats');
+                const pnlElements = document.querySelectorAll('#pnlValue');
+                statsElements.forEach((el) => { el.textContent = statsText || ''; });
+                pnlElements.forEach((el) => {
+                  el.textContent = pnlText || '';
+                  el.style.color = isProfit ? '#16a34a' : '#dc2626';
+                });
+              }
+
+              function clearPnLPanel() {
+                updatePnLPanel('', '', true);
+              }
+
+              function clearAutoSessionStats() {
+                autoSessionWins = 0;
+                autoSessionLosses = 0;
+                autoSessionPNL = 0;
+                clearPnLPanel();
+                updateSidebarSessionSummary(0, 0, 0);
+              }
+
+              function findAutoInputByLabel(labelText) {
+                const target = labelText.toUpperCase();
+                const inputs = Array.from(document.querySelectorAll('input[type="number"], input[type="text"], input[type="tel"]'));
+                for (const input of inputs) {
+                  const section = input.closest('div.rounded-xl') || input.closest('label');
+                  if (!section) continue;
+                  const text = section.textContent ? section.textContent.toUpperCase().replace(/\s+/g, ' ').trim() : '';
+                  if (text.includes(target) && text.length <= 80) {
+                    return input;
+                  }
+                }
+                return null;
+              }
+
+              function readAutoConfig() {
+                const amountInput = document.getElementById('amountInput');
+                const targetProfitInput = findAutoInputByLabel('Target Profit') || document.getElementById('targetProfitInput');
+                const stopLossInput = findAutoInputByLabel('Stop Loss') || document.getElementById('stopLossInput');
+                const multiplierInput = findAutoInputByLabel('Multiplier') || document.getElementById('multiplierInput');
+
+                const stake = Number(amountInput?.value || '0');
+                const target_profit = Number(targetProfitInput?.value || '0');
+                const stop_loss = Number(stopLossInput?.value || '0');
+                const multiplier = Number(multiplierInput?.value || '0');
+
+                console.log('Auto config inputs:', {
+                  amountInput: amountInput?.value,
+                  targetProfitInput: targetProfitInput?.value,
+                  stopLossInput: stopLossInput?.value,
+                  multiplierInput: multiplierInput?.value,
+                  usedFallback: {
+                    targetProfit: targetProfitInput && targetProfitInput.id !== 'targetProfitInput',
+                    stopLoss: stopLossInput && stopLossInput.id !== 'stopLossInput',
+                    multiplier: multiplierInput && multiplierInput.id !== 'multiplierInput'
+                  }
+                });
+
+                if (!amountInput || Number.isNaN(stake) || stake <= 0) {
+                  throw new Error('Enter a valid stake amount before starting auto.');
+                }
+                if (!targetProfitInput || Number.isNaN(target_profit) || target_profit <= 0) {
+                  throw new Error('Enter a valid target profit before starting auto.');
+                }
+                if (!stopLossInput || Number.isNaN(stop_loss) || stop_loss <= 0) {
+                  throw new Error('Enter a valid stop loss before starting auto.');
+                }
+                if (!multiplierInput || Number.isNaN(multiplier) || multiplier < 1) {
+                  throw new Error('Enter a valid multiplier (>= 1) before starting auto.');
+                }
+
+                return { stake, target_profit, stop_loss, multiplier };
+              }
+
+              async function sendBackendAutoCommand(action, tradeType = null) {
+                const payload = { action };
+                if (tradeType) {
+                  payload.trade_type = tradeType;
+                }
+                if (action === 'START') {
+                  try {
+                    const config = readAutoConfig();
+                    payload.stake = config.stake;
+                    payload.target_profit = config.target_profit;
+                    payload.stop_loss = config.stop_loss;
+                    payload.multiplier = config.multiplier;
+                    console.log('Auto command payload:', payload);
+                    window.lastAutoConfig = Object.assign({}, payload);
+                  } catch (err) {
+                      showToast(err.message, true);
+                    return false;
+                  }
+                }
+
+                try {
+                  const response = await fetch(`${API_BASE_URL}/auto`, {
+                    method: 'POST',
+                    headers: {
+                      'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(payload)
+                  });
+                  const result = await response.json();
+                  if (!response.ok) {
+                    throw new Error(result.error || 'Auto control failed');
+                  }
+                  autoRunning = result.enabled;
+                  autoContract = result.enabled ? result.trade_type : null;
+                  updateAutoButtons();
+                  if (action === 'STOP') {
+                    clearAutoSessionStats();
+                    updateAutoStatusMessage('Auto trading stopped.');
+                  } else if (autoRunning && payload.target_profit != null) {
+                    hideAutoStatusOverlay();
+                    updateAutoStatusMessage(`Auto running ${payload.trade_type} · TP $${payload.target_profit.toFixed(2)} · SL $${payload.stop_loss.toFixed(2)} · x${payload.multiplier}`);
+                  }
+                  return true;
+                } catch (err) {
+                  console.error('Auto control failed:', err);
+                  showToast(err.message || 'Auto control failed', true);
+                  return false;
+                }
+              }
+
+              function setTradingMode(mode) {
+                if (mode !== 'AUTO' && mode !== 'MANUAL') return;
+                tradingMode = mode;
+                updateTradingModeUI();
+                if (tradingMode !== 'AUTO') {
+                  autoRunning = false;
+                  autoContract = null;
+                  updateAutoButtons();
+                } else {
+                  updateAutoButtons();
+                }
+                console.log('Trading mode set to', tradingMode);
+              }
+
+              async function loadAutoSessionState() {
+                try {
+                  const response = await fetch(`${API_BASE_URL}/auto`, {
+                    method: 'GET',
+                    headers: {
+                      'Content-Type': 'application/json'
+                    }
+                  });
+                  if (!response.ok) {
+                    console.warn('Unable to load auto session state:', response.status);
+                    autoRunning = false;
+                    autoContract = null;
+                    updateAutoButtons();
+                    return;
+                  }
+
+                  const result = await response.json();
+                  const targetProfitInput = document.getElementById('targetProfitInput');
+                  const stopLossInput = document.getElementById('stopLossInput');
+                  const multiplierInput = document.getElementById('multiplierInput');
+                  const sessionWins = result.session && result.session.wins != null
+                    ? Number(result.session.wins)
+                    : result.session && result.session.wins_count != null
+                      ? Number(result.session.wins_count)
+                      : result.session && result.session.win_count != null
+                        ? Number(result.session.win_count)
+                        : null;
+                  const sessionLosses = result.session && result.session.losses != null
+                    ? Number(result.session.losses)
+                    : result.session && result.session.losses_count != null
+                      ? Number(result.session.losses_count)
+                      : result.session && result.session.loss_count != null
+                        ? Number(result.session.loss_count)
+                        : null;
+                  const sessionProfitValue = Number(result.session && result.session.session_profit || 0);
+                  clearPnLPanel();
+                  if (result.session) {
+                    if (targetProfitInput && result.session.target_profit != null) {
+                      targetProfitInput.value = result.session.target_profit;
+                    }
+                    if (stopLossInput && result.session.stop_loss != null) {
+                      stopLossInput.value = result.session.stop_loss;
+                    }
+                    if (multiplierInput && result.session.multiplier != null) {
+                      multiplierInput.value = result.session.multiplier;
+                    }
+                  }
+                  if (result.session) {
+                    const stoppedReason = result.session.stop_reason;
+                    const totalProfit = Number(result.session.session_profit || 0).toFixed(2);
+                    const totalProfitValue = Number(result.session.session_profit || 0);
+                    if (result.enabled) {
+                      tradingMode = 'AUTO';
+                      autoRunning = true;
+                      autoContract = result.session.strategy || result.session.trade_type || null;
+                      if (!autoContract) {
+                        autoRunning = false;
+                      } else {
+                        updateAutoStatusMessage(`Auto running ${autoContract} · TP $${result.session.target_profit || 0} · SL $${result.session.stop_loss || 0} · x${result.session.multiplier || 1}`);
+                        if (sessionWins != null || sessionLosses != null) {
+                          updateSessionStatsPanel(sessionWins || 0, sessionLosses || 0, sessionProfitValue);
+                          updateAutoSessionStats(sessionWins || 0, sessionLosses || 0, sessionProfitValue);
+                        } else {
+                          updatePnLPanel(`TP $${result.session.target_profit || 0} · SL $${result.session.stop_loss || 0}`, `P/L $${totalProfit}`, totalProfitValue >= 0);
+                        }
+                      }
+                    } else {
+                      autoRunning = false;
+                      autoContract = null;
+                      if (stoppedReason === 'target_profit_reached') {
+                          updateAutoStatusMessage(`Auto stopped: TP hit $${result.session.target_profit}. Total profit: $${totalProfit}`);
+                          showAutoStoppedOverlay(stoppedReason, totalProfit);
+                      } else if (stoppedReason === 'target_loss_reached') {
+                          updateAutoStatusMessage(`Auto stopped: SL hit $${result.session.stop_loss}. Total loss: $${Math.abs(totalProfit).toFixed(2)}`);
+                          showAutoStoppedOverlay(stoppedReason, totalProfit);
+                      } else {
+                        updateAutoStatusMessage(`Auto trading stopped. Total P/L $${totalProfit}`);
+                      }
+                      clearAutoSessionStats();
+                    }
+                  } else {
+                    autoRunning = false;
+                    autoContract = null;
+                    updateAutoStatusMessage('Auto trading is stopped.');
+                    clearPnLPanel();
+                  }
+                  updateTradingModeUI();
+                  updateAutoButtons();
+                } catch (err) {
+                  console.error('Error loading auto session state:', err);
+                  autoRunning = false;
+                  autoContract = null;
+                  updateAutoButtons();
+                }
+              }
+
+              tradeEvenButton.addEventListener("click", async () => {
+                if (tradingMode === 'AUTO') {
+                  if (autoRunning && autoContract === 'EVEN') {
+                    await sendBackendAutoCommand('STOP');
+                    return;
+                  }
+                  await sendBackendAutoCommand('START', 'EVEN');
+                  return;
+                }
+                submitTrade("EVEN");
+              });
+
+              tradeOddButton.addEventListener("click", async () => {
+                if (tradingMode === 'AUTO') {
+                  if (autoRunning && autoContract === 'ODD') {
+                    await sendBackendAutoCommand('STOP');
+                    return;
+                  }
+                  await sendBackendAutoCommand('START', 'ODD');
+                  return;
+                }
+                submitTrade("ODD");
+              });
+
+              tradeButtons.push(tradeEvenButton, tradeOddButton);
+
+              tradingModeButtons.forEach((button) => {
+                button.addEventListener('click', () => {
+                  setTradingMode(button.dataset.tradingMode);
+                });
+              });
+
+              setTradingMode(tradingMode);
+              loadAutoSessionState();
+
+              const container = document.getElementById("amountbx");
+
+              /* append UI */
+              container.innerHTML += `
+              <div id="trade-input-box" class="flex items-center">
+
+                <!-- MINUS -->
+                <button type="button" id="minusBtn"
+                  class="w-10 h-12 flex items-center justify-center rounded-l-xl transition-all active:scale-90"
+                  style="color: rgb(59, 130, 246);">
+
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"></path>
+                  </svg>
+
+                </button>
+
+                <!-- INPUT -->
+                <div class="flex-1 flex items-baseline justify-center gap-1 py-1 cursor-text">
+
+                  <span class="text-sm font-bold" style="color: rgb(59, 130, 246);">$</span>
+
+                  <input
+                    id="amountInput"
+                    inputmode="decimal"
+                    placeholder="0.10"
+                    class="w-24 bg-transparent text-center text-2xl font-extrabold outline-none"
+                    type="text"
+                    value="10"
+                    style="color: rgb(15, 23, 42);"
+                  />
+
+                </div>
+
+                <!-- PLUS -->
+                <button type="button" id="plusBtn"
+                  class="w-10 h-12 flex items-center justify-center rounded-r-xl transition-all active:scale-90"
+                  style="color: rgb(59, 130, 246);">
+
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M5 12h14"></path>
+                    <path d="M12 5v14"></path>
+
+                  </svg>
+
+                </button>
+
+              </div>
+              `;
+
+              /* make it functional */
+              const input = document.getElementById("amountInput");
+              const plusBtn = document.getElementById("plusBtn");
+              const minusBtn = document.getElementById("minusBtn");
+
+              const STEP = 1;
+              const MIN = 0;
+
+              plusBtn.onclick = () => {
+                let v = parseFloat(input.value) || 0;
+                input.value = (v + STEP).toFixed(2);
+              };
+
+              minusBtn.onclick = () => {
+                let v = parseFloat(input.value) || 0;
+                v = v - STEP;
+                if (v < MIN) v = MIN;
+                input.value = v.toFixed(2);
+              };
+
+              input.addEventListener("input", () => {
+                input.value = input.value.replace(/[^0-9.]/g, "");
+              });
+                const tetra = document.getElementById("tetra");
+
+                function showShimmer() {
+                  tetra.innerHTML = `
+                  <style>
+                    @keyframes shimmer {
+                      0% { transform: translateX(-100%); }
+                      100% { transform: translateX(100%); }
+                    }
+
+                    .duration-container {
+                      display: flex;
+                      gap: 8px;
+                      width: 100%;
+                    }
+
+                    .shimmer-btn {
+                      position: relative;
+                      overflow: hidden;
+                      flex: 1;
+                      height: 38px;
+                      border-radius: 10px;
+                      background: #e5e7eb;
+                      border: 1px solid #d1d5db;
+                    }
+
+                    .shimmer-btn::after {
+                      content: "";
+                      position: absolute;
+                      top: 0;
+                      left: -100%;
+                      width: 100%;
+                      height: 100%;
+                      background: linear-gradient(
+                        90deg,
+                        transparent,
+                        rgba(255,255,255,0.85),
+                        transparent
+                      );
+                      animation: shimmer 1.2s infinite;
+                    }
+
+                    .trade-btn {
+                      flex: 1;
+                      height: 38px;
+                      border-radius: 10px;
+                      border: 1px solid #e2e8f0;
+                      background: #f1f5f9;
+                      color: #94a3b8;
+                      font-size: 11px;
+                      font-weight: 600;
+                      cursor: pointer;
+                      transition: all 0.2s ease;
+                    }
+
+                    .trade-btn.active {
+                      background: #3b82f6;
+                      color: white;
+                      border-color: #3b82f6;
+                    }
+                  </style>
+
+                  <div class="duration-container">
+                    <div class="shimmer-btn"></div>
+                    <div class="shimmer-btn"></div>
+                    <div class="shimmer-btn"></div>
+                  </div>
+                  `;
+                }
+
+                function renderButtons(data) {
+                  tetra.innerHTML = `
+                    <style>
+                      .duration-container {
+                        display: flex;
+                        gap: 8px;
+                        width: 100%;
+                      }
+
+                      .trade-btn {
+                        flex: 1;
+                        height: 38px;
+                        border-radius: 10px;
+                        border: 1px solid #e2e8f0;
+                        background: #f1f5f9;
+                        color: #94a3b8;
+                        font-size: 11px;
+                        font-weight: 600;
+                        cursor: pointer;
+                        transition: all 0.2s ease;
+                      }
+
+                      .trade-btn.active {
+                        background: #3b82f6;
+                        color: white;
+                        border-color: #3b82f6;
+                      }
+                    </style>
+
+                    <div class="duration-container">
+                      ${data.map((item, index) => `
+                        <button
+                          class="trade-btn ${index === 0 ? 'active' : ''}"
+                          data-id="${item.id}"
+                          data-code="${item.code}">
+                          ${item.name}
+                        </button>
+                      `).join('')}
+                    </div>
+                  `;
+
+                const buttons = tetra.querySelectorAll(".trade-btn");
+
+                buttons.forEach(button => {
+                  button.addEventListener("click", () => {
+
+                    buttons.forEach(btn => {
+                      btn.classList.remove("active");
+                    });
+
+                    button.classList.add("active");
+
+                    console.log("Selected:", {
+                      id: button.dataset.id,
+                      code: button.dataset.code,
+                      name: button.innerText
+                    });
+
+                  });
+                });
+              }
+
+              async function loadDurationTypes() {
+                showShimmer();
+
+                try {
+
+                  const response = await fetch(`${API_BASE_URL}/duration-types`);
+
+                  if (!response.ok) {
+                    throw new Error("API failed");
+                  }
+
+                  const data = await response.json();
+
+                  if (!Array.isArray(data) || data.length === 0) {
+                    setTimeout(loadDurationTypes, 2000);
+                    return;
+                  }
+
+                  renderButtons(data);
+
+                } catch (err) {
+
+                  console.error(err);
+
+                  setTimeout(loadDurationTypes, 2000);
+                }
+              }
+
+              loadDurationTypes();
+ 
+              
+                            
+              window.addEventListener('appinstalled', function() {
+                console.log('[PWA] App installed');
+                window.__pwaPrompt = null;
+              });
+                          </script><script src="./js/2bf3d2557f5eae5a.js" id="_R_" async=""></script><script>(self.__next_f=self.__next_f||[]).push([0])</script><script>self.__next_f.push([1,"1:\"$Sreact.fragment\"\n2:I[39756,[\"./js/ff1a16fafef87110.js\",\"./js/d2be314c3ece3fbe.js\"],\"default\"]\n3:I[37457,[\"./js/ff1a16fafef87110.js\",\"./js/d2be314c3ece3fbe.js\"],\"default\"]\n4:I[92825,[\"./js/ff1a16fafef87110.js\",\"./js/d2be314c3ece3fbe.js\"],\"ClientSegmentRoot\"]\n5:I[95821,[\"./js/8e5a459394ec20b1.js\"],\"default\"]\n7:I[47257,[\"./js/ff1a16fafef87110.js\",\"./js/d2be314c3ece3fbe.js\"],\"ClientPageRoot\"]\n8:I[4444,[\"./js/8e5a459394ec20b1.js\",\"./js/8b95424e1ef65462.js\",\"./js/2103f368d28ab59e3.js\"],\"default\"]\nb:I[97367,[\"./js/ff1a16fafef87110.js\",\"./js/d2be314c3ece3fbe.js\"],\"OutletBoundary\"]\nc:\"$Sreact.suspense\"\ne:I[97367,[\"./js/ff1a16fafef87110.js\",\"./js/d2be314c3ece3fbe.js\"],\"ViewportBoundary\"]\n10:I[97367,[\"./js/ff1a16fafef87110.js\",\"./js/d2be314c3ece3fbe.js\"],\"MetadataBoundary\"]\n12:I[68027,[\"./js/ff1a16fafef87110.js\",\"./js/d2be314c3ece3fbe.js\"],\"default\"]\n:HL[\"./css/8a7c861954c045bb.css\",\"style\"]\n"])</script><script>self.__next_f.push([1,"0:{\"P\":null,\"b\":\"OoGQn9QN0qj5jAe55xS3s\",\"c\":[\"\",\"trade\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"trade\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",true],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"./css/8a7c861954c045bb.css\",\"precedence\":\"next\",\"crossOrigin\":\"$undefined\",\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"children\":[[\"$\",\"head\",null,{\"children\":[,[\"$\",\"meta\",null,{\"name\":\"theme-color\",\"content\":\"#3B82F6\"}],[\"$\",\"meta\",null,{\"name\":\"apple-mobile-web-app-capable\",\"content\":\"yes\"}],[\"$\",\"meta\",null,{\"name\":\"apple-mobile-web-app-status-bar-style\",\"content\":\"black-translucent\"}]]}],[\"$\",\"body\",null,{\"className\":\"antialiased\",\"children\":[[\"$\",\"$L2\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L3\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":404}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}],[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"\\n              window.__pwaPrompt = null;\\n              window.addEventListener('beforeinstallprompt', function(e) {\\n                e.preventDefault();\\n                window.__pwaPrompt = e;\\n                console.log('[PWA] Install prompt captured');\\n              });\\n              window.addEventListener('appinstalled', function() {\\n                console.log('[PWA] App installed');\\n                window.__pwaPrompt = null;\\n              });\\n                          \"}}]]}]]}]]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"script\",\"script-0\",{\"src\":\"./js/8e5a459394ec20b1.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$L4\",null,{\"Component\":\"$5\",\"slots\":{\"children\":[\"$\",\"$L2\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L3\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]},\"serverProvidedParams\":{\"params\":{},\"promises\":[\"$@6\"]}}]]}],{\"children\":[[\"$\",\"$1\",\"c\",{\"children\":[[\"$\",\"$L7\",null,{\"Component\":\"$8\",\"serverProvidedParams\":{\"searchParams\":{},\"params\":\"$0:f:0:1:1:children:0:props:children:1:props:serverProvidedParams:params\",\"promises\":[\"$@9\",\"$@a\"]}}],[[\"$\",\"script\",\"script-0\",{\"src\":\"./js/8b95424e1ef65462.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"./js/2103f368d28ab59e.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$Lb\",null,{\"children\":[\"$\",\"$c\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@d\"}]}]]}],{},null,false,false]},null,false,false]},null,false,false],[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$Le\",null,{\"children\":\"$Lf\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L10\",null,{\"children\":[\"$\",\"$c\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L11\"}]}]}],null]}],false]],\"m\":\"$undefined\",\"G\":[\"$12\",[]],\"S\":true}\n"])</script><script>self.__next_f.push([1,"6:\"$0:f:0:1:1:children:0:props:children:1:props:serverProvidedParams:params\"\n9:{}\na:\"$0:f:0:1:1:children:0:props:children:1:props:serverProvidedParams:params\"\n"])</script><script>self.__next_f.push([1,"f:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}]]\n"])</script><script>self.__next_f.push([1,"d:null\n11:[[\"$\",\"title\",\"0\",{\"children\":\"TagOption - Binary Trading Platform\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Trade binary options on synthetic indices\"}]]\n"])</script><script defer="" src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;aef2e3dc49cc49508f86b483d424f432&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}" crossorigin="anonymous"></script>
+<next-route-announcer style="position: absolute;"></next-route-announcer>
+<script>
+
+  
+(function(){
+  const markUp = `
+    <div id="ws-sim-panel" style="position:fixed;bottom:18px;right:18px;max-width:360px;width:100%;max-height:420px;overflow:hidden;background:rgba(15,23,42,0.94);color:#f8fafc;border:1px solid rgba(148,163,184,0.2);border-radius:22px;box-shadow:0 24px 80px rgba(15,23,42,0.25);font-family:ui-sans-serif,system-ui,sans-serif;font-size:13px;line-height:1.4;z-index:99999;">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:12px 14px 8px;gap:12px;">
+        <div>
+          <div style="font-weight:700;">WebSocket feed simulator</div>
+          <div id="ws-sim-status" style="margin-top:4px;color:#c7d2fe;font-size:11px;">Starting simulation…</div>
+        </div>
+        <button id="ws-sim-toggle" style="background:transparent;border:1px solid rgba(255,255,255,0.14);color:#f8fafc;border-radius:999px;padding:6px 10px;font-size:11px;cursor:pointer;">hide</button>
+      </div>
+      <div id="ws-sim-chart-shell" style="padding:0 14px 14px;display:flex;flex-direction:column;gap:10px;">
+        <div id="ws-sim-meta" style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px;">
+          <div style="display:flex;flex-direction:column;gap:4px;">
+            <div id="ws-sim-price" style="font-size:18px;font-weight:700;color:#eef2ff;">volatility_10_1s: 9738.57</div>
+            <div id="ws-sim-change" style="font-size:12px;color:#34d399;">+0.00 (0.00%)</div>
+          </div>
+          <div style="font-size:11px;color:#c7d2fe;">Live mock feed</div>
+        </div>
+        <div style="position:relative;width:100%;height:210px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);border-radius:18px;overflow:hidden;">
+          <canvas id="ws-sim-canvas" style="width:100%;height:100%;display:block;background-color:black;"></canvas>
+        </div>
+      </div>
+    </div>`;
+
+  function createPanel() {
+    if (document.getElementById('ws-sim-panel')) return;
+    const wrapper = document.createElement('div');
+    wrapper.innerHTML = markUp;
+    const panel = wrapper.firstElementChild;
+    document.body.appendChild(panel);
+    attachSimulation(panel);
+  }
+
+  function attachSimulation(panel) {
+    const status = panel.querySelector('#ws-sim-status');
+    const toggle = panel.querySelector('#ws-sim-toggle');
+    const chartShell = panel.querySelector('#ws-sim-chart-shell');
+    const panelCanvas = panel.querySelector('#ws-sim-canvas');
+    const pageCanvas = Array.from(document.querySelectorAll('canvas')).find((el) => {
+      return el.closest('#ws-sim-panel') && el.classList.contains('w-full') && el.classList.contains('h-full') && el.classList.contains('cursor-grab');
+    });
+    const canvas = panelCanvas || pageCanvas || panel.querySelector('canvas');
+    const priceLabel = panel.querySelector('#ws-sim-price');
+    const changeLabel = panel.querySelector('#ws-sim-change');
+    const ctx = canvas.getContext('2d');
+    const series = [];
+    const maxPoints = 150;
+    const tickSpacing = 24;
+    let prevPricePoint = null;
+    let targetPricePoint = null;
+    let animationStart = 0;
+    const animationDuration = 800;
+    let isAnimating = false;
+    let autoFollow = true;
+
+    // interaction state for zoom & pan
+    let zoom = 1; // 1 = fit width
+    let panX = 0; // pixels
+    let isPanning = false;
+    let lastPanX = 0;
+
+    function lineTotalWidth(pointCount = series.length) {
+      const effectivePoints = Math.max(pointCount, 2);
+      return tickSpacing * (effectivePoints - 1) * zoom;
+    }
+
+    function computeMinZoom(pointCount = series.length) {
+      const effectivePoints = Math.max(pointCount, 2);
+      const availableWidth = Math.max(1, canvas.clientWidth - 2 * 14);
+      const requiredWidth = tickSpacing * (effectivePoints - 1);
+      return Math.min(1, availableWidth / Math.max(1, requiredWidth));
+    }
+
+    function clampPan(innerWidth, pointCount = series.length) {
+      const totalWidth = lineTotalWidth(pointCount);
+      if (totalWidth <= innerWidth) {
+        const minPan = 0;
+        const maxPan = innerWidth - totalWidth;
+        if (panX < minPan) panX = minPan;
+        if (panX > maxPan) panX = maxPan;
+        return;
+      }
+      const minPan = innerWidth - totalWidth;
+      const maxPan = 0;
+      if (panX < minPan) panX = minPan;
+      if (panX > maxPan) panX = maxPan;
+    }
+
+    function easeOutCubic(t) {
+      return 1 - Math.pow(1 - t, 3);
+    }
+
+    function resizeCanvas() {
+      const ratio = window.devicePixelRatio || 1;
+      const width = Math.max(1, canvas.clientWidth || (canvas.parentElement && canvas.parentElement.clientWidth) || 1);
+      const height = Math.max(1, canvas.clientHeight || (canvas.parentElement && canvas.parentElement.clientHeight) || 1);
+      canvas.style.width = width + 'px';
+      canvas.style.height = height + 'px';
+      canvas.width = Math.round(width * ratio);
+      canvas.height = Math.round(height * ratio);
+      ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+      // ensure zoom and pan limits after resize
+      const padding = 14;
+      const innerWidth = Math.max(1, width - 2 * padding);
+      const minZoom = computeMinZoom(series.length);
+      zoom = Math.max(minZoom, zoom);
+      if (autoFollow) {
+        const totalWidth = lineTotalWidth(series.length);
+        panX = totalWidth <= innerWidth ? (innerWidth - totalWidth) / 2 : Math.min(0, innerWidth - totalWidth);
+      }
+      clampPan(innerWidth);
+      drawChart();
+    }
+
+    function getDisplaySeries(timestamp) {
+      if (!isAnimating || !prevPricePoint || !targetPricePoint || series.length <= 1) {
+        return series;
+      }
+      const elapsed = timestamp - animationStart;
+      const progress = Math.min(1, elapsed / animationDuration);
+      const eased = easeOutCubic(progress);
+      const display = series.slice();
+      const animatedLast = {...targetPricePoint};
+      animatedLast.price = prevPricePoint.price + (targetPricePoint.price - prevPricePoint.price) * eased;
+      display[display.length - 1] = animatedLast;
+      if (progress >= 1) {
+        isAnimating = false;
+      }
+      return display;
+    }
+
+    function drawChart(timestamp = performance.now()) {
+      const width = canvas.clientWidth;
+      const height = canvas.clientHeight;
+      ctx.clearRect(0, 0, width, height);
+      if (!series.length) return;
+      const displaySeries = getDisplaySeries(timestamp);
+      const prices = displaySeries.map((p) => p.price);
+      const minPrice = Math.min(...prices);
+      const maxPrice = Math.max(...prices);
+      const padding = 14;
+      const innerWidth = width - 2 * padding;
+      const innerHeight = height - 2 * padding;
+      const range = Math.max(1, maxPrice - minPrice);
+
+      const totalWidth = lineTotalWidth(displaySeries.length);
+      const scaledWidth = totalWidth;
+
+      // draw price line
+      ctx.strokeStyle = 'rgba(165,243,252,0.8)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      displaySeries.forEach((point, index) => {
+        const x = padding + panX + tickSpacing * index * zoom;
+        const y = padding + innerHeight - ((point.price - minPrice) / range) * innerHeight;
+        if (index === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      });
+      ctx.shadowColor = 'rgba(34,197,94,0.35)';
+      ctx.shadowBlur = 12;
+      ctx.stroke();
+      ctx.shadowBlur = 0;
+
+      // fill under the curve (using the visible area and actual tick spacing)
+      const gradient = ctx.createLinearGradient(0, padding, 0, height - padding);
+      gradient.addColorStop(0, 'rgba(34,197,94,0.22)');
+      gradient.addColorStop(1, 'rgba(34,197,94,0)');
+      ctx.fillStyle = gradient;
+      ctx.beginPath();
+      displaySeries.forEach((point, index) => {
+        const x = padding + panX + tickSpacing * index * zoom;
+        const y = padding + innerHeight - ((point.price - minPrice) / range) * innerHeight;
+        if (index === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      });
+      const lastPointX = padding + panX + tickSpacing * (displaySeries.length - 1) * zoom;
+      ctx.lineTo(lastPointX, padding + innerHeight);
+      ctx.lineTo(padding + panX, padding + innerHeight);
+      ctx.closePath();
+      ctx.fill();
+
+      // Draw horizontal price gridlines and fixed labels (they stay fixed on the chart area)
+      ctx.strokeStyle = 'rgba(148,163,184,0.45)';
+      ctx.lineWidth = 1;
+      ctx.setLineDash([6, 6]);
+      ctx.fillStyle = '#c7d2fe';
+      ctx.font = '11px ui-sans-serif,system-ui,sans-serif';
+      // render labels on the right but inset inside the chart area so the external UI won't cover them
+      ctx.textAlign = 'right';
+      ctx.textBaseline = 'middle';
+      const horizontalGrid = 6;
+      for (let i = 0; i < horizontalGrid; i++) {
+        const y = padding + (innerHeight * i) / (horizontalGrid - 1);
+        ctx.beginPath();
+        ctx.moveTo(padding, y);
+        ctx.lineTo(padding + innerWidth, y);
+        ctx.stroke();
+        const value = (maxPrice - (range * i) / (horizontalGrid - 1)).toFixed(2);
+        // inset labels slightly from right edge so they remain visible when page overlays appear
+        const labelX = padding + innerWidth - 6;
+        ctx.fillText(value, labelX, y);
+      }
+
+      // Draw vertical time grid lines to align with the bottom axis ticks
+      const verticalGrid = Math.max(displaySeries.length, 1);
+      for (let i = 0; i < verticalGrid; i++) {
+        const x = padding + panX + tickSpacing * i * zoom;
+        ctx.beginPath();
+        ctx.moveTo(x, padding);
+        ctx.lineTo(x, padding + innerHeight);
+        ctx.stroke();
+      }
+      ctx.setLineDash([]);
+
+      // draw the bottom timeline axis with relative time ticks
+      const axisY = height - 14;
+      ctx.strokeStyle = 'rgba(148,163,184,0.6)';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(padding, axisY);
+      ctx.lineTo(padding + innerWidth, axisY);
+      ctx.stroke();
+      ctx.font = '10px ui-sans-serif,system-ui,sans-serif';
+      ctx.fillStyle = '#c7d2fe';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'top';
+      const labelStep = Math.max(1, Math.ceil(displaySeries.length / 12));
+      for (let i = 0; i < displaySeries.length; i++) {
+        const x = padding + panX + tickSpacing * i * zoom;
+        ctx.beginPath();
+        ctx.moveTo(x, axisY - 4);
+        ctx.lineTo(x, axisY + 4);
+        ctx.stroke();
+
+        if (i % labelStep !== 0 && i !== displaySeries.length - 1) continue;
+        const point = displaySeries[i];
+        const label = point.timeString || new Date(point.time).toLocaleTimeString();
+        ctx.fillText(label, x, axisY + 6);
+      }
+
+      // draw latest point marker and a live price tag attached to the head of the graph
+      const latest = displaySeries[displaySeries.length - 1];
+      const lastX = padding + panX + tickSpacing * (displaySeries.length - 1) * zoom;
+      const lastY = padding + innerHeight - ((latest.price - minPrice) / range) * innerHeight;
+      ctx.fillStyle = '#22c55e';
+      ctx.beginPath();
+      ctx.arc(lastX, lastY, 4, 0, Math.PI * 2);
+      ctx.fill();
+
+      // price tag (fixed horizontally near right edge of chart area, vertically anchored to price)
+      const tagText = latest.price.toFixed(2);
+      ctx.font = '12px ui-sans-serif,system-ui,sans-serif';
+      const metrics = ctx.measureText(tagText);
+      const tagW = Math.ceil(metrics.width) + 12;
+      const tagH = 22;
+      const tagX = padding + innerWidth - tagW - 6;
+      let tagY = lastY - tagH / 2;
+      // clamp tag inside chart
+      tagY = Math.max(padding + 4, Math.min(tagY, padding + innerHeight - tagH - 4));
+      // tag background color depends on up/down (compare to previous price if available)
+      const prev = displaySeries.length > 1 ? displaySeries[displaySeries.length - 2].price : latest.price;
+      const up = latest.price >= prev;
+      ctx.fillStyle = up ? '#16a34a' : '#ef4444';
+      // rounded rect
+      const r = 6;
+      ctx.beginPath();
+      ctx.moveTo(tagX + r, tagY);
+      ctx.lineTo(tagX + tagW - r, tagY);
+      ctx.quadraticCurveTo(tagX + tagW, tagY, tagX + tagW, tagY + r);
+      ctx.lineTo(tagX + tagW, tagY + tagH - r);
+      ctx.quadraticCurveTo(tagX + tagW, tagY + tagH, tagX + tagW - r, tagY + tagH);
+      ctx.lineTo(tagX + r, tagY + tagH);
+      ctx.quadraticCurveTo(tagX, tagY + tagH, tagX, tagY + tagH - r);
+      ctx.lineTo(tagX, tagY + r);
+      ctx.quadraticCurveTo(tagX, tagY, tagX + r, tagY);
+      ctx.closePath();
+      ctx.fill();
+      // price text
+      ctx.fillStyle = '#fff';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(tagText, tagX + tagW / 2, tagY + tagH / 2);
+      // straight horizontal connector line from the label to the latest point, matching the tag color
+      ctx.strokeStyle = up ? 'rgba(22,163,74,0.9)' : 'rgba(239,68,68,0.9)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(tagX + tagW, tagY + tagH / 2);
+      ctx.lineTo(lastX, tagY + tagH / 2);
+      ctx.stroke();
+      // mark the connection point at the line head for visibility
+      ctx.fillStyle = up ? 'rgba(22,163,74,0.9)' : 'rgba(239,68,68,0.9)';
+      ctx.beginPath();
+      ctx.arc(lastX, tagY + tagH / 2, 2, 0, Math.PI * 2);
+      ctx.fill();
+
+      const now = Date.now();
+      transactionUpdateMarkers = transactionUpdateMarkers.filter((marker) => marker.expiresAt > now);
+      transactionUpdateMarkers.forEach((marker, markerIndex) => {
+        const index = resolveMarkerPointIndex(displaySeries, marker);
+        if (index === -1) return;
+        const point = displaySeries[index];
+        const markerX = padding + panX + tickSpacing * index * zoom;
+        const markerY = padding + innerHeight - ((point.price - minPrice) / range) * innerHeight;
+        const markerColor = marker.status === 'win' ? '#16a34a' : '#ef4444';
+        const offsetY = markerIndex * 6;
+
+        ctx.strokeStyle = markerColor;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(markerX, markerY - offsetY, 9, 0, Math.PI * 2);
+        ctx.stroke();
+
+        const flagX = markerX + 10;
+        const flagY = markerY - 14 - offsetY;
+        ctx.strokeStyle = markerColor;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(flagX, flagY);
+        ctx.lineTo(flagX, flagY + 12);
+        ctx.stroke();
+        ctx.fillStyle = markerColor;
+        ctx.beginPath();
+        ctx.moveTo(flagX, flagY);
+        ctx.lineTo(flagX + 8, flagY + 4);
+        ctx.lineTo(flagX, flagY + 8);
+        ctx.closePath();
+        ctx.fill();
+      });
+    }
+
+    function renderFrame(timestamp) {
+      drawChart(timestamp);
+      requestAnimationFrame(renderFrame);
+    }
+
+    requestAnimationFrame(renderFrame);
+
+    function normalizePayload(raw) {
+      let parsed = raw;
+      if (typeof raw === 'string') {
+        try {
+          parsed = JSON.parse(raw);
+        } catch (e) {
+          console.error('Failed to parse WS payload:', e, raw);
+          return null;
+        }
+      }
+      if (parsed && typeof parsed === 'object' && parsed.type && parsed.data !== undefined) {
+        return parsed;
+      }
+      return parsed.data || parsed;
+    }
+
+    function getLastDecimalDigit(price) {
+      const numericPrice = typeof price === 'number' ? price : Number(price);
+      if (!Number.isFinite(numericPrice)) return 0;
+      const formatted = numericPrice.toFixed(2);
+      return Number(formatted.slice(-1));
+    }
+
+    function updateDigitPointers(lastDigit) {
+      const pointerSelector = '.border-t-\\[\\#f59e0b\\]';
+      document.querySelectorAll(pointerSelector).forEach((pointer) => {
+        const band = pointer.closest('.flex.justify-between.items-center') 
+           || pointer.closest('.flex.items-center');
+        if (!band) return;
+        const blocks = Array.from(band.children).filter((child) => {
+          return child.nodeType === 1 && child.classList && child.classList.contains('flex') && child.classList.contains('flex-col');
+        });
+        const targetBlock = blocks[lastDigit];
+        if (!targetBlock) return;
+        if (targetBlock.contains(pointer)) return;
+        targetBlock.appendChild(pointer);
+      });
+    }
+
+    function updateChart(payload, options = {}) {
+      if (!payload) return;
+      const isHistory = options.history === true;
+      if (series.length >= maxPoints) series.shift();
+      const nextPoint = {
+        price: payload.price,
+        time: payload.timestamp || Date.now(),
+        timeString: payload.timeString || (payload.timestamp ? new Date(payload.timestamp).toLocaleTimeString() : new Date().toLocaleTimeString()),
+        sequence: payload.sequence,
+        lastDigit: payload.lastDigit ?? getLastDecimalDigit(payload.price)
+      };
+      prevPricePoint = series.length ? series[series.length - 1] : nextPoint;
+      targetPricePoint = nextPoint;
+      series.push(nextPoint);
+      const padding = 14;
+      const innerWidth = canvas.clientWidth - 2 * padding;
+      if (autoFollow) {
+        const totalWidth = lineTotalWidth(series.length);
+        panX = totalWidth <= innerWidth ? (innerWidth - totalWidth) / 2 : Math.min(0, innerWidth - totalWidth);
+        clampPan(innerWidth);
+      }
+      if (isHistory) {
+        isAnimating = false;
+      } else {
+        animationStart = performance.now();
+        isAnimating = true;
+      }
+      priceLabel.textContent = 'volatility_10_1s: ' + nextPoint.price.toFixed(2);
+      const change = payload.change ?? (series.length > 1 ? nextPoint.price - prevPricePoint.price : 0);
+      const changePercent = payload.changePercent ?? (prevPricePoint.price ? (change / prevPricePoint.price) * 100 : 0);
+      const changeText = (change >= 0 ? '+' : '') + change.toFixed(2) + ' (' + changePercent.toFixed(2) + '%)';
+      changeLabel.textContent = changeText;
+      changeLabel.style.color = change >= 0 ? '#34d399' : '#f87171';
+      try {
+        updateDigitPointers(nextPoint.lastDigit);
+      } catch (e) {
+        console.warn('Digit pointer update failed:', e);
+      }
+      // expose state for debugging
+      try { window.simChartState = {zoom, panX}; } catch (e) {}
+    }
+
+    // Pointer / wheel handlers for pan & zoom
+    (function installInteraction() {
+      const rectForMouse = () => canvas.getBoundingClientRect();
+      canvas.addEventListener('wheel', function (e) {
+        // new behavior: plain wheel -> zoom, Shift+wheel -> pan
+        const padding = 14;
+        const width = canvas.clientWidth;
+        const innerWidth = width - 2 * padding;
+        const minZoom = computeMinZoom(series.length);
+        if (e.shiftKey) {
+          e.preventDefault();
+          autoFollow = false;
+          panX -= e.deltaY;
+          clampPan(innerWidth);
+        } else {
+          e.preventDefault();
+          const rect = rectForMouse();
+          const mouseX = e.clientX - rect.left;
+          const factor = e.deltaY < 0 ? 1.12 : 1 / 1.12;
+          const prevZoom = zoom;
+          zoom = Math.max(minZoom, Math.min(3, zoom * factor));
+          // keep mouse anchored
+          panX = panX - (mouseX - padding - panX) * (zoom / prevZoom - 1);
+          clampPan(innerWidth);
+        }
+        try { window.simChartState = {zoom, panX}; } catch (e) {}
+      }, {passive: false});
+
+      canvas.addEventListener('mousedown', function (e) {
+        autoFollow = false;
+        isPanning = true;
+        lastPanX = e.clientX;
+        canvas.style.cursor = 'grabbing';
+        e.preventDefault();
+      });
+      window.addEventListener('mousemove', function (e) {
+        if (!isPanning) return;
+        const dx = e.clientX - lastPanX;
+        lastPanX = e.clientX;
+        panX += dx;
+        const padding = 14;
+        const innerWidth = canvas.clientWidth - 2 * padding;
+        clampPan(innerWidth);
+      });
+      window.addEventListener('mouseup', function () {
+        if (!isPanning) return;
+        isPanning = false;
+        canvas.style.cursor = '';
+      });
+
+      // double-click to reset
+      canvas.addEventListener('dblclick', function () {
+        zoom = 1;
+        panX = 0;
+        autoFollow = true;
+      });
+    })();
+
+    function buildDigitStats(baseCounts) {
+      const counts = baseCounts.map((count) => Math.max(1, count + Math.round((Math.random() - 0.5) * 4)));
+      const total = counts.reduce((sum, value) => sum + value, 0);
+      const stats = {};
+      counts.forEach((count, index) => {
+        stats[index] = {count, percentage: ((count / total) * 100).toFixed(1)};
+      });
+      return stats;
+    }
+
+    function createPriceMessage(sequence, previousPrice) {
+      const price = Number((previousPrice + (Math.random() - 0.5) * 15).toFixed(2));
+      const change = Number((price - previousPrice).toFixed(2));
+      const changePercent = Number((change / previousPrice * 100).toFixed(12));
+      return {
+        type: 'price',
+        data: {
+          asset: 'volatility_10_1s',
+          price,
+          change,
+          changePercent,
+          lastDigit: getLastDecimalDigit(price),
+          timestamp: Date.now(),
+          sequence,
+          globalSequence: sequence + 4832808,
+          digitStats: buildDigitStats([35,53,56,42,48,60,52,47,60,48])
+        }
+      };
+    }
+
+    function simulateWebSocket() {
+      let connected = false;
+      let sequence = 402735;
+      let lastPrice = 9738.57;
+      const client = {
+        onopen: null,
+        onmessage: null,
+        onclose: null,
+        onerror: null,
+        close() {
+          connected = false;
+          clearInterval(timer);
+          if (client.onclose) client.onclose({code:1000, reason:'simulation stopped'});
+        }
+      };
+
+      const timer = setInterval(function() {
+        if (!connected) return;
+        const payload = createPriceMessage(sequence++, lastPrice);
+        lastPrice = payload.data.price;
+        if (client.onmessage) client.onmessage({data: JSON.stringify(payload)});
+      }, 1000);
+
+      setTimeout(function() {
+        connected = true;
+        if (client.onopen) client.onopen({type:'open'});
+        status.textContent = 'WS connected – charting simulated price';
+      }, 250);
+
+      return client;
+    }
+
+    // Initially hide the chart shell
+    chartShell.style.display = 'none';
+    panel.style.height = 'auto';
+    toggle.textContent = 'show';
+
+    toggle.addEventListener('click', function() {
+      const hidden = chartShell.style.display === 'none';
+      if (hidden) {
+        chartShell.style.display = '';
+        panel.style.height = '';
+        toggle.textContent = 'hide';
+        resizeCanvas();
+      } else {
+        chartShell.style.display = 'none';
+        panel.style.height = 'auto';
+        toggle.textContent = 'show';
+      }
+    });
+
+    const resizeTarget = canvas.parentElement || canvas;
+    if (window.ResizeObserver) {
+      const observer = new ResizeObserver(resizeCanvas);
+      observer.observe(resizeTarget);
+    }
+    window.addEventListener('resize', resizeCanvas);
+    requestAnimationFrame(resizeCanvas);
+
+    tradeNotices = new Map();
+    tradeNoticeOrder = [];
+    const NOTICE_TIMEOUT_MS = 2000;
+    const MARKER_LIFETIME_MS = 8000;
+    let transactionUpdateMarkers = [];
+    let activeNoticeTab = 'OPEN';
+    let closedTradeCache = [];
+    let noticesLoading = false;
+
+    // preload win/fail sounds (placed in css/effects/)
+    const sounds = {
+      win: null,
+      fail: null
+    };
+    try {
+      sounds.win = new Audio('./css/effects/win.mp3');
+      sounds.fail = new Audio('./css/effects/fail.mp3');
+      sounds.win.preload = 'auto';
+      sounds.fail.preload = 'auto';
+    } catch (e) {
+      // ignore if Audio is not available or files missing
+      console.warn('Audio init failed', e && e.message);
+    }
+
+    const symbolNames = {
+      volatility_10_1s: 'Volatility 10 (1s)',
+      volatility_10: 'Volatility 10',
+      volatility_15_1s: 'Volatility 15 (1s)',
+      volatility_25_1s: 'Volatility 25 (1s)',
+      volatility_25: 'Volatility 25',
+      volatility_30_1s: 'Volatility 30 (1s)',
+      volatility_50_1s: 'Volatility 50 (1s)',
+      volatility_50: 'Volatility 50',
+      volatility_75_1s: 'Volatility 75 (1s)',
+      volatility_75: 'Volatility 75',
+      volatility_90_1s: 'Volatility 90 (1s)',
+      volatility_100_1s: 'Volatility 100 (1s)',
+      volatility_100: 'Volatility 100'
+    };
+
+    function renderNoticeBoard() {
+      const board = document.getElementById('tradenoticeboard');
+      if (!board) return;
+
+      if (noticesLoading && activeNoticeTab === 'CLOSED') {
+        board.innerHTML = `
+          <div bis_skin_checked="1" class="flex flex-col items-center justify-center py-12 px-4">
+            <div class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center mb-3" bis_skin_checked="1">
+              <div class="w-5 h-5 rounded-full border-4 border-gray-300 border-t-transparent animate-spin"></div>
+            </div>
+            <p class="text-sm font-medium text-gray-900 mb-1">Loading closed trades...</p>
+            <p class="text-xs text-gray-500 text-center">Please wait while closed positions are loaded.</p>
+          </div>
+        `;
+        return;
+      }
+
+      const visibleItems = activeNoticeTab === 'CLOSED'
+        ? closedTradeCache
+        : tradeNoticeOrder.map((id) => tradeNotices.get(id)).filter(Boolean);
+
+      if (!visibleItems.length) {
+        const emptyTitle = activeNoticeTab === 'CLOSED' ? 'No closed trades yet' : activeNoticeTab === 'TRANSACTIONS' ? 'No transactions yet' : 'No open positions';
+        const emptySubtitle = activeNoticeTab === 'CLOSED'
+          ? 'Closed trades appear here once they finish.'
+          : activeNoticeTab === 'TRANSACTIONS'
+            ? 'Transaction events will appear here.'
+            : 'Your active trades will appear here.';
+
+        board.innerHTML = `
+          <div bis_skin_checked="1" class="flex flex-col items-center justify-center py-12 px-4">
+            <div class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center mb-3" bis_skin_checked="1">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-dot text-gray-400"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="1"></circle></svg>
+            </div>
+            <p class="text-sm font-medium text-gray-900 mb-1">${emptyTitle}</p>
+            <p class="text-xs text-gray-500 text-center">${emptySubtitle}</p>
+          </div>
+        `;
+        return;
+      }
+
+      board.innerHTML = visibleItems.map((item) => {
+        const symbolLabel = symbolNames[item.symbol] || item.symbol || 'Trade';
+        const rawStatus = String(item.status || '').trim().toUpperCase();
+        const status = rawStatus || (activeNoticeTab === 'CLOSED' && item.exit_price != null ? 'CLOSED' : 'OPEN');
+        const stake = Number(item.stake) || 0;
+        const payout = Number(item.payout || 0);
+        const tradeProfit = payout - stake;
+        const isUpdated = status !== 'OPEN';
+        const isWin = isUpdated && tradeProfit > 0;
+        const statusLabel = status === 'OPEN' ? 'Open' : isWin ? 'Won' : 'Lost';
+        const resultText = status === 'OPEN'
+          ? 'Waiting for update'
+          : `${tradeProfit >= 0 ? '+' : '-'}$${Math.abs(tradeProfit).toFixed(2)}`;
+        const cardStateClass = status === 'OPEN' ? 'trade-notice-card open' : `trade-notice-card updated-${isWin ? 'win' : 'loss'}`;
+        const chipClass = status === 'OPEN' ? 'bg-sky-100 text-sky-600' : isWin ? 'bg-emerald-100 text-emerald-700' : 'bg-red-100 text-red-700';
+        const resultColorClass = status === 'OPEN' ? 'text-slate-500' : isWin ? 'text-emerald-600' : 'text-red-600';
+        const resultIcon = status === 'OPEN' ? '⏳' : isWin ? '🚩' : '❌';
+
+        return `
+          <div class="${cardStateClass}">
+            <div class="trade-notice-card-header">
+              <div>
+                <div class="trade-notice-symbol">${symbolLabel}</div>
+                <div class="trade-notice-meta">
+                  <span>${item.trade_type || 'Trade'}</span>
+                  <span class="trade-notice-chip ${chipClass}">${status}</span>
+                </div>
+              </div>
+              <div class="trade-notice-status ${resultColorClass}">${statusLabel}</div>
+            </div>
+
+            <div class="trade-notice-grid">
+              <div>Entry</div>
+              <div class="text-right">${item.entry_digit ?? '-'} @ ${item.entry_price ?? '-'}</div>
+              <div>Exit</div>
+              <div class="text-right">${item.exit_digit ?? '-'} @ ${item.exit_price ?? '-'}</div>
+              <div>Stake</div>
+              <div class="text-right">$${stake.toFixed(2)}</div>
+              <div>ID</div>
+              <div class="text-right">${item.id}</div>
+            </div>
+
+            <div class="trade-notice-summary">
+              <div class="trade-notice-value ${resultColorClass}">${status === 'OPEN' ? `Stake $${stake.toFixed(2)}` : resultText}</div>
+              <div class="trade-notice-result-text">${isUpdated ? 'Transaction complete' : 'Pending update'}</div>
+            </div>
+
+            ${isUpdated ? `
+              <div class="trade-notice-update-banner ${isWin ? 'win' : 'loss'}">
+                <span>${resultIcon}</span>
+                <span>${resultText}</span>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function addOrUpdateTradeNotice(data, isUpdate) {
+      const itemId = data.id;
+      if (!itemId) return;
+      const existing = tradeNotices.get(itemId) || {};
+      const updated = {
+        ...existing,
+        ...data,
+        status: data.status || existing.status || 'OPEN'
+      };
+
+      if (existing.timer) {
+        clearTimeout(existing.timer);
+        updated.timer = null;
+      }
+
+      if (!existing.id) {
+        tradeNoticeOrder.unshift(itemId);
+      }
+
+      tradeNotices.set(itemId, updated);
+
+      if (tradeNoticeOrder.length > 10) {
+        const removedId = tradeNoticeOrder.pop();
+        tradeNotices.delete(removedId);
+      }
+
+      if (isUpdate) {
+        updated.timer = setTimeout(() => {
+          tradeNotices.delete(itemId);
+          const index = tradeNoticeOrder.indexOf(itemId);
+          if (index !== -1) tradeNoticeOrder.splice(index, 1);
+          renderNoticeBoard();
+        }, NOTICE_TIMEOUT_MS);
+        tradeNotices.set(itemId, updated);
+      }
+
+      renderNoticeBoard();
+    }
+
+    async function loadClosedTrades() {
+      noticesLoading = true;
+      closedTradeCache = [];
+      renderNoticeBoard();
+
+      try {
+        const response = await fetch(`${API_BASE_URL}/trades?status=CLOSED`);
+        if (!response.ok) {
+          throw new Error(`Failed to load closed trades: ${response.status}`);
+        }
+
+        const data = await response.json();
+        closedTradeCache = Array.isArray(data) ? data : [];
+      } catch (error) {
+        console.error(error);
+      } finally {
+        noticesLoading = false;
+        renderNoticeBoard();
+      }
+    }
+
+    function setActiveNoticeTab(tab) {
+      activeNoticeTab = tab;
+      ['noticeTabOpen', 'noticeTabClosed', 'noticeTabTransactions'].forEach((id) => {
+        const button = document.getElementById(id);
+        if (!button) return;
+        const active = button.dataset.tab === tab;
+        button.style.color = active ? '#0f172a' : '#6b7280';
+        button.style.fontWeight = active ? '700' : '500';
+      });
+      renderNoticeBoard();
+      if (tab === 'CLOSED' && !closedTradeCache.length) {
+        loadClosedTrades();
+      }
+    }
+
+    function attachNoticeTabEvents() {
+      const openBtn = document.getElementById('noticeTabOpen');
+      const closedBtn = document.getElementById('noticeTabClosed');
+      const transactionsBtn = document.getElementById('noticeTabTransactions');
+
+      if (openBtn) openBtn.addEventListener('click', () => setActiveNoticeTab('OPEN'));
+      if (closedBtn) closedBtn.addEventListener('click', () => setActiveNoticeTab('CLOSED'));
+      if (transactionsBtn) transactionsBtn.addEventListener('click', () => setActiveNoticeTab('TRANSACTIONS'));
+    }
+
+    function resolveMarkerPointIndex(displaySeries, marker) {
+      if (!marker || marker.key == null) return -1;
+      const pointKey = String(marker.key);
+      const exactIndex = displaySeries.findIndex((p) => {
+        if (marker.type === 'sequence') {
+          return String(p.sequence) === pointKey;
+        }
+        return String(p.time) === pointKey || String(p.timestamp) === pointKey;
+      });
+      if (exactIndex !== -1) return exactIndex;
+
+      if (marker.type === 'sequence') {
+        const seq = Number(pointKey);
+        if (!Number.isNaN(seq)) {
+          const nearbySequence = [seq - 1, seq + 1];
+          for (const candidate of nearbySequence) {
+            const nearbyIndex = displaySeries.findIndex((p) => Number(p.sequence) === candidate);
+            if (nearbyIndex !== -1) return nearbyIndex;
+          }
+        }
+      }
+
+      if (marker.entryPrice != null && !Number.isNaN(marker.entryPrice)) {
+        let bestIndex = -1;
+        let bestDiff = Infinity;
+        displaySeries.forEach((point, index) => {
+          const diff = Math.abs(point.price - marker.entryPrice);
+          if (diff < bestDiff) {
+            bestDiff = diff;
+            bestIndex = index;
+          }
+        });
+        if (bestIndex !== -1 && bestDiff <= 0.25) {
+          return bestIndex;
+        }
+      }
+
+      if (marker.entryTime) {
+        const entryTime = Number(marker.entryTime);
+        if (!Number.isNaN(entryTime)) {
+          let bestIndex = -1;
+          let bestDiff = Infinity;
+          displaySeries.forEach((point, index) => {
+            const diff = Math.abs((point.time || point.timestamp || 0) - entryTime);
+            if (diff < bestDiff) {
+              bestDiff = diff;
+              bestIndex = index;
+            }
+          });
+          if (bestIndex !== -1 && bestDiff <= 5000) {
+            return bestIndex;
+          }
+        }
+      }
+
+      return -1;
+    }
+
+    let currentUserId = null;
+
+    async function loadCurrentUser() {
+      try {
+        const response = await fetch(`${API_BASE_URL}/auth/me`, { credentials: 'include' });
+        if (!response.ok) {
+          console.warn('Unable to load current user for UI filters.');
+          return;
+        }
+        const result = await response.json();
+        const user = result.user;
+        if (user && user.id) {
+          currentUserId = user.id;
+          const profileDisplay = document.getElementById('profileDisplay');
+          if (profileDisplay) {
+            profileDisplay.textContent = user.username || user.email || 'My Account';
+          }
+        }
+      } catch (err) {
+        console.warn('Failed to fetch current user', err);
+      }
+    }
+
+    function showTradeInsertNotice(data) {
+      if (currentUserId !== null && data.user_id !== currentUserId) return;
+      addOrUpdateTradeNotice(data, false);
+    }
+
+    function showTransactionNotice(data) {
+      if (currentUserId !== null && data.user_id !== currentUserId) return;
+      const payout = Number(data.payout || 0);
+      const stake = Number(data.stake || 0);
+      const profit = payout - stake;
+      const isWin = profit > 0;
+      // play sound for win/fail
+      try {
+        if (isWin && sounds.win) {
+          sounds.win.currentTime = 0;
+          sounds.win.play().catch(() => {});
+        } else if (!isWin && sounds.fail) {
+          sounds.fail.currentTime = 0;
+          sounds.fail.play().catch(() => {});
+        }
+      } catch (e) {
+        // ignore playback errors
+      }
+      const pointKey = data.sequence ?? data.entry_tick_sequence ?? data.timestamp ?? data.time;
+      const keyType = data.sequence || data.entry_tick_sequence ? 'sequence' : 'timestamp';
+      const marker = {
+        key: pointKey,
+        type: keyType,
+        status: isWin ? 'win' : 'loss',
+        payout,
+        stake,
+        entryPrice: Number(data.entry_price ?? data.price ?? 0),
+        entryTime: data.entry_tick_time ?? data.entry_tick_timestamp ?? data.timestamp ?? data.time,
+        createdAt: Date.now(),
+        expiresAt: Date.now() + MARKER_LIFETIME_MS
+      };
+      transactionUpdateMarkers.push(marker);
+      setTimeout(() => {
+        const index = transactionUpdateMarkers.indexOf(marker);
+        if (index !== -1) transactionUpdateMarkers.splice(index, 1);
+      }, MARKER_LIFETIME_MS);
+      addOrUpdateTradeNotice(data, true);
+    }
+
+    async function initializeCurrentUser() {
+      await loadCurrentUser();
+    }
+
+    const wsHost = window.location.host || '127.0.0.1:3000';
+    const wsProtocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+    let ws = new WebSocket(`${wsProtocol}//${wsHost}`);
+    function bindSocket(socket) {
+      socket.onopen = function() {
+        status.textContent = 'WS connected – chart ready';
+      };
+      socket.onmessage = function(event) {
+        const payload = normalizePayload(event.data);
+        if (!payload) return;
+        if (payload.type === "history") {
+          payload.data.forEach((tick) => updateChart(tick, { history: true }));
+          return;
+        }
+        if (payload.type === "price") {
+          updateChart(payload.data || payload);
+          return;
+        }
+        if (payload.type === "trade_insert") {
+          showTradeInsertNotice(payload.data || payload);
+          return;
+        }
+        if (payload.type === "transaction_update") {
+          showTransactionNotice(payload.data || payload);
+          return;
+        }
+        if (payload.type === "auto_message") {
+          const data = payload.data || payload;
+          if (currentUserId !== null && data.user_id !== currentUserId) return;
+          const message = data.message || 'Auto trading update';
+          updateAutoStatusMessage(message, data.reason === 'target_loss_reached');
+          
+          // Update live stats if available
+          if (data.wins !== undefined || data.losses !== undefined || data.wins_count !== undefined || data.losses_count !== undefined || data.total_profit !== undefined || data.session_profit !== undefined) {
+            const wins = data.wins !== undefined
+              ? Number(data.wins)
+              : data.wins_count !== undefined
+                ? Number(data.wins_count)
+                : autoSessionWins;
+            const losses = data.losses !== undefined
+              ? Number(data.losses)
+              : data.losses_count !== undefined
+                ? Number(data.losses_count)
+                : autoSessionLosses;
+            const pnl = Number(data.total_profit !== undefined
+              ? data.total_profit
+              : data.session_profit !== undefined
+                ? data.session_profit
+                : autoSessionPNL);
+            updateAutoSessionStats(wins, losses, pnl);
+            updateSessionStatsPanel(wins, losses, pnl);
+          }
+          
+          if (data.reason === 'target_profit_reached' || data.reason === 'target_loss_reached' || data.enabled === false) {
+            autoRunning = false;
+            autoContract = null;
+            updateAutoButtons();
+            const profitValue = Number(data.total_profit || 0);
+            clearAutoSessionStats();
+            showAutoStoppedOverlay(data.reason, profitValue);
+          }
+          return;
+        }
+      };
+      socket.onerror = function() {
+        if (socket === ws) {
+          status.textContent = 'WS error, using local mock feed';
+          console.warn('WS connection failed, falling back to simulated feed');
+          const fallback = simulateWebSocket();
+          ws = fallback;
+          bindSocket(fallback);
+          window.priceWebSocket = fallback;
+        }
+      };
+    }
+    bindSocket(ws);
+    renderNoticeBoard();
+    attachNoticeTabEvents();
+    setActiveNoticeTab(activeNoticeTab);
+    window.priceWebSocket = ws;
+  }
+
+  function scheduleInjection() {
+    if (!document.body) return setTimeout(scheduleInjection, 50);
+    createPanel();
+  }
+
+  if (document.readyState === 'complete' || document.readyState === 'interactive') {
+    scheduleInjection();
+  } else {
+    window.addEventListener('DOMContentLoaded', scheduleInjection);
+    window.addEventListener('load', scheduleInjection);
+  }
+})();
+</script>
+<script>
+  // Duration Types Loader
+  (function() {
+    console.log('📦 Duration Types Loader Script Loaded');
+
+    async function loadDurationTypes() {
+      try {
+        const response = await fetch(`${API_BASE_URL}/duration-types`);
+        if (!response.ok) {
+          console.error('Failed to fetch duration types:', response.statusText);
+          return;
+        }
+
+        const durationTypes = await response.json();
+        if (!Array.isArray(durationTypes) || durationTypes.length === 0) {
+          console.warn('No duration types returned from API');
+          return;
+        }
+
+        // Create button HTML using duration type names from database
+        const buttonsHTML = durationTypes.map((type, index) => {
+          const isFirst = index === 0;
+          const bgColor = isFirst ? 'rgb(59, 130, 246)' : 'rgb(241, 245, 249)';
+          const textColor = isFirst ? 'rgb(255, 255, 255)' : 'rgb(148, 163, 184)';
+          const borderColor = isFirst ? 'rgb(59, 130, 246)' : 'rgb(226, 232, 240)';
+          const buttonText = type.name;
+          console.log(`Creating button ${index}: "${buttonText}" (raw: ${JSON.stringify(type)})`);
+          return `<button class="flex-1 py-2 rounded-lg text-[11px] font-semibold transition-all text-center duration-type-btn" data-index="${index}" style="background-color: ${bgColor}; color: ${textColor}; border: 1px solid ${borderColor};">${buttonText}</button>`;
+        }).join('');
+
+        console.log('🔧 Generated buttons HTML:', buttonsHTML);
+
+        const buttonHTML = `
+          <div class="flex px-3 pt-3 gap-1 duration-types-buttons" bis_skin_checked="1">
+            ${buttonsHTML}
+          </div>
+        `;
+        
+
+        // Find the parent container and replace its content
+        const parent = document.getElementById('tetra') || document.querySelector('.flex.px-3.pt-3.gap-1');
+        
+        if (parent) {
+          //console.log('Found parent container, replacing content');
+          parent.innerHTML = buttonsHTML;
+          parent.classList.add('duration-types-buttons');
+          console.log('✅ Buttons replaced successfully');
+
+          // Make the first button green
+          setTimeout(() => {
+            const firstButton = document.querySelector('.duration-type-btn');
+            if (firstButton) {
+              firstButton.style.backgroundColor = 'green';
+              firstButton.style.color = 'white';
+              firstButton.style.borderColor = 'green';
+              console.log('✅ Made first button green');
+            }
+          }, 200);
+
+          // Verify the buttons were inserted with correct text
+          setTimeout(() => {
+            const insertedButtons = document.querySelectorAll('.duration-type-btn');
+            console.log('🔍 Verifying inserted buttons:', insertedButtons.length);
+            insertedButtons.forEach((btn, idx) => {
+              console.log(`Button ${idx} text: "${btn.textContent}"`);
+            });
+          }, 100);
+        } else {
+          //console.log('Parent container not found, appending to body');
+          document.body.insertAdjacentHTML('beforeend', buttonHTML);
+        }
+      } catch (error) {
+        console.error('Error loading duration types:', error);
+      }
+    }
+
+    // Load duration types when page is ready
+    if (document.readyState === 'complete' || document.readyState === 'interactive') {
+      loadDurationTypes();
+    } else {
+      window.addEventListener('DOMContentLoaded', loadDurationTypes);
+      window.addEventListener('load', loadDurationTypes);
+    }
+  })();
+
+  // Real-time digit frequency analyzer - WITH SVG CIRCLE UPDATES
+  (function() {
+    const MAX_PRICES = 150;
+    const priceBuffer = [];
+    const digitCounts = Array(10).fill(0);
+    const CIRCLE_DASHARRAY = 141.3716694115407;
+
+    console.log('🔍 Digit Analyzer Script Loaded');
+
+    function getLastDigit(price) {
+      const str = price.toString();
+      const dotIndex = str.indexOf('.');
+      if (dotIndex === -1) return parseInt(str[str.length - 1]);
+      const decimalPart = str.substring(dotIndex + 1);
+      return parseInt(decimalPart[1] || decimalPart[0] || '0');
+    }
+
+    function updateDigitPointers(lastDigit) {
+      //console.log('🎯 Updating pointer for digit:', lastDigit);
+
+      // The pointer is a triangle with border-t-[#f59e0b] styling
+      const pointerSelector = '[class*="border-t-\\[\\#f59e0b\\]"]';
+      const pointers = document.querySelectorAll(pointerSelector);
+
+      //console.log('Found', pointers.length, 'pointer elements');
+
+      pointers.forEach((pointer) => {
+        // Find the parent digit block container
+        const digitBlock = pointer.closest('.flex.flex-col.items-center');
+        if (!digitBlock) {
+          //console.log('No digit block found for pointer');
+          return;
+        }
+
+        // Find the band/container that holds all digit blocks
+        const band = digitBlock.parentElement;
+        if (!band) {
+          console.log('No band found');
+          return;
+        }
+
+        // Get all digit blocks
+        const blocks = Array.from(band.children).filter((child) => {
+          return child.nodeType === 1 && child.classList && child.classList.contains('flex') && child.classList.contains('flex-col');
+        });
+
+        //console.log('Found', blocks.length, 'digit blocks');
+        const targetBlock = blocks[lastDigit];
+        if (!targetBlock) {
+          //console.log('No target block for digit:', lastDigit);
+          return;
+        }
+        if (targetBlock.contains(pointer)) {
+          //console.log('Pointer already in target block');
+          return;
+        }
+
+        //console.log('Moving pointer to digit:', lastDigit);
+        targetBlock.appendChild(pointer);
+      });
+    }
+
+    function updateDigitStats() {
+      // Reset counts
+      for (let i = 0; i < 10; i++) digitCounts[i] = 0;
+      
+      // Recalculate from buffer
+      priceBuffer.forEach(price => {
+        const digit = getLastDigit(price);
+        digitCounts[digit]++;
+      });
+      
+      const total = priceBuffer.length || 1;
+      
+      // Calculate percentages and find min/max for color scaling
+      const percentages = [];
+      for (let i = 0; i < 10; i++) {
+        percentages.push((digitCounts[i] / total) * 100);
+      }
+      
+      const minPercent = Math.min(...percentages);
+      const maxPercent = Math.max(...percentages);
+      const range = maxPercent - minPercent || 1;
+      
+      // Update each digit display
+      for (let i = 0; i < 10; i++) {
+        const percentage = percentages[i].toFixed(2);
+        const normalized = (percentages[i] - minPercent) / range;
+        updateDigitUI(i, percentage, normalized);
+      }
+    }
+
+    function updateDigitUI(digit, percentage, normalized) {
+      const percentNum = parseFloat(percentage);
+      
+      // Determine color: only green for most frequent, red for least frequent
+      let color;
+      if (normalized === 1) {
+        color = 'rgb(0, 255, 0)'; // Most frequent - green
+      } else if (normalized === 0) {
+        color = 'rgb(255, 0, 0)'; // Least frequent - red
+      } else {
+        color = 'rgb(148, 163, 184)'; // Others - gray
+      }
+      
+      // Update SVG stroke-dashoffset and color
+      const gradientId = `fillGradient-desktop-${digit}-none`;
+      const defs = Array.from(document.querySelectorAll('defs')).find(d => {
+        return d.querySelector(`#${gradientId}`);
+      });
+      
+      if (defs) {
+        const svg = defs.closest('svg');
+        if (svg) {
+          // Find the second circle (the stroke circle)
+          const circles = svg.querySelectorAll('circle');
+          if (circles.length >= 2) {
+            const strokeCircle = circles[1]; // Second circle has the stroke
+            const newDashoffset = CIRCLE_DASHARRAY * (1 - percentNum / 100);
+            strokeCircle.setAttribute('stroke-dashoffset', newDashoffset.toString());
+            strokeCircle.setAttribute('stroke', color);
+          }
+        }
+      }
+      
+      // Update percentage text
+      const allSpans = document.querySelectorAll('span');
+      allSpans.forEach(span => {
+        const text = span.textContent.trim();
+        
+        // Look for existing percentage text
+        if (text.match(/^\d+\.\d+%$/) || text === digit.toString()) {
+          const parent = span.parentElement;
+          if (parent) {
+            // Check if this span is near our digit
+            const siblings = Array.from(parent.querySelectorAll('span'));
+            let isOurDigit = false;
+            
+            siblings.forEach(sib => {
+              if (sib.textContent.trim() === digit.toString()) {
+                isOurDigit = true;
+              }
+            });
+            
+            if (isOurDigit && text.match(/^\d+\.\d+%$/)) {
+              const newText = percentage + '%';
+              if (span.textContent !== newText) {
+                span.textContent = newText;
+                span.style.color = color;
+              }
+            }
+          }
+        }
+      });
+    }
+
+    function addPrice(price) {
+      priceBuffer.push(price);
+      if (priceBuffer.length > MAX_PRICES) {
+        priceBuffer.shift();
+      }
+      const lastDigit = getLastDigit(price);
+      //console.log(`📍 New Price: ${price}, Buffer Size: ${priceBuffer.length}, Last Digit: ${lastDigit}`);
+      updateDigitStats();
+      updateDigitPointers(lastDigit);
+    }
+
+    // Intercept WebSocket
+    const OriginalWS = window.WebSocket;
+    window.WebSocket = class extends OriginalWS {
+      constructor(...args) {
+        super(...args);
+        console.log('🔗 WebSocket created');
+        
+        this.addEventListener('message', (event) => {
+          try {
+            const msg = JSON.parse(event.data);
+            
+            if (msg.type === 'price' && msg.data?.price) {
+              //console.log('📊 Price message received:', msg.data.price);
+              addPrice(msg.data.price);
+            } else if (msg.type === 'history' && Array.isArray(msg.data)) {
+              //console.log('📚 History received:', msg.data.length, 'ticks');
+              msg.data.forEach(tick => {
+                if (tick.price) priceBuffer.push(tick.price);
+              });
+              if (priceBuffer.length > MAX_PRICES) {
+                priceBuffer.splice(0, priceBuffer.length - MAX_PRICES);
+              }
+              updateDigitStats();
+            }
+          } catch (e) {
+            console.error('Parse error:', e);
+          }
+        });
+      }
+    };
+    
+    console.log('✅ Digit Analyzer Ready');
+  })();
+</script>
+
+  <div id="autoStatusOverlay" style="display:none;position:fixed;inset:0;z-index:9999;pointer-events:auto;align-items:center;justify-content:center;background:rgba(15,23,42,0.45);backdrop-filter:blur(8px);">
+    <div id="autoStatusOverlayCard" style="display:flex;flex-direction:column;align-items:center;gap:16px;max-width:90vw;width:auto;padding:18px;border-radius:18px;box-shadow:0 24px 70px rgba(2,6,23,0.18);background:rgba(248,250,252,0.98);border:1px solid rgba(16,185,129,0.25);pointer-events:auto;">
+      <div style="display:flex;align-items:center;gap:14px;width:100%;">
+        <span id="autoStatusOverlayIcon" style="font-size:28px;line-height:1;flex:0 0 auto;"></span>
+        <div style="display:flex;flex-direction:column;gap:6px;text-align:left;flex:1 1 auto;">
+          <div id="autoStatusOverlayTitle" style="font-size:18px;font-weight:800;color:#14532d;">Auto stopped</div>
+          <div id="autoStatusOverlayMessage" style="font-size:15px;color:#14532d;">Total profit: $0.00</div>
+          <div id="autoStatusOverlayStats" style="font-size:14px;font-weight:600;color:#14532d;margin-top:4px;">W0 L0 PNL $0.00</div>
+        </div>
+      </div>
+      <div style="width:100%;display:flex;justify-content:center;">
+        <button id="autoStatusContinueBtn" style="background:#10b981;color:white;padding:10px 18px;border-radius:10px;border:none;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(16,185,129,0.18);">Continue trading</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

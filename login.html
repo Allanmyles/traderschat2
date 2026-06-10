@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#101827; color:#f8fafc; display:flex; align-items:center; justify-content:center; min-height:100vh; }
+    .card { width:100%; max-width:400px; padding:32px; border-radius:24px; background:rgba(15,23,42,.95); box-shadow:0 30px 60px rgba(0,0,0,.35); }
+    h1 { margin:0 0 16px; font-size:24px; }
+    label { display:block; margin-top:16px; font-size:14px; color:#cbd5e1; }
+    input { width:100%; padding:12px 14px; margin-top:8px; border-radius:12px; border:1px solid #334155; background:#0f172a; color:#f8fafc; }
+    button { width:100%; margin-top:24px; padding:14px; border:none; border-radius:12px; background:#2563eb; color:#fff; font-size:16px; cursor:pointer; }
+    button:disabled { opacity:.6; cursor:default; }
+    .hint { margin-top:16px; color:#94a3b8; font-size:13px; }
+    .error { margin-top:16px; color:#f87171; font-size:14px; }
+    .success { margin-top:16px; color:#34d399; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Sign in</h1>
+    <div class="hint">Use the demo credentials below or your account details.</div>
+    <div class="hint">Email: user@example.com · Password: password</div>
+    <form id="loginForm">
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="you@example.com" required value="user@example.com" />
+      <label for="password">Password</label>
+      <input id="password" type="password" placeholder="Password" required value="password" />
+      <button type="submit">Login</button>
+      <div id="message"></div>
+    </form>
+  </div>
+  <script>
+    const form = document.getElementById('loginForm');
+    const message = document.getElementById('message');
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      message.textContent = '';
+      message.className = '';
+      const email = document.getElementById('email').value.trim();
+      const password = document.getElementById('password').value;
+
+      try {
+        const response = await fetch('/api/auth/login', {
+          method: 'POST',
+          credentials: 'include',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ email, password })
+        });
+
+        const result = await response.json();
+        if (!response.ok) {
+          message.textContent = result.error || 'Login failed';
+          message.className = 'error';
+          return;
+        }
+
+        message.textContent = 'Login successful. Redirecting...';
+        message.className = 'success';
+        window.location.href = '/dashboard';
+      } catch (error) {
+        message.textContent = 'Unable to login. Check your network.';
+        message.className = 'error';
+      }
+    });
+  </script>
+</body>
+</html>
